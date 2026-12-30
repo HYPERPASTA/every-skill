@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-label="A request goes to every-skill, which picks one of 21 categories and opens one guide">
+<rect width="1200" height="560" fill="#f5f5f5"/>
+<text x="40" y="62" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#2d3142" text-anchor="start">You ask</text>
+<text x="310" y="62" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#2d3142" text-anchor="start">It picks a category</text>
+<text x="870" y="62" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#2d3142" text-anchor="start">It opens one guide</text>
+<rect x="40" y="232" width="200" height="128" rx="8" fill="#ffffff" stroke="#2d3142" stroke-width="1.5"/>
+<text x="60" y="274" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#2d3142" text-anchor="start">“Is this email</text>
+<text x="60" y="292" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#2d3142" text-anchor="start">from my bank</text>
+<text x="60" y="316" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#2d3142" text-anchor="start">real?”</text>
+<path d="M248 296H293" stroke="#2d3142" stroke-width="1.8"/><path d="M292 290L302 296L292 302Z" fill="#2d3142"/>
+<rect x="310" y="95" width="160" height="48" rx="8" fill="#ffffff" stroke="#c9ccd4" stroke-width="1.5"/>
+<text x="324" y="125" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#2d3142" text-anchor="start">thinking</text>
+<text x="456" y="125" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#6b7080" text-anchor="end">16</text>
+<rect x="482" y="95" width="160" height="48" rx="8" fill="#ffffff" stroke="#c9ccd4" stroke-width="1.5"/>
+<text x="496" y="125" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#2d3142" text-anchor="start">research</text>
+<text x="628" y="125" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#6b7080" text-anchor="end">13</text>
+<rect x="654" y="95" width="160" height="48" rx="8" fill="#ffffff" stroke="#c9ccd4" stroke-width="1.5"/>
+<text x="668" y="125" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#2d3142" text-anchor="start">learning</text>
+<text x="800" y="125" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#6b7080" text-anchor="end">7</text>
+<rect x="310" y="153" width="160" height="48" rx="8" fill="#ffffff" stroke="#c9ccd4" stroke-width="1.5"/>
+<text x="324" y="183" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#2d3142" text-anchor="start">writing</text>
+<text x="456" y="183" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#6b7080" text-anchor="end">16</text>
+<rect x="482" y="153" width="160" height="48" rx="8" fill="#ffffff" stroke="#c9ccd4" stroke-width="1.5"/>
+<text x="496" y="183" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#2d3142" text-anchor="start">stories</text>
+<text x="628" y="183" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#6b7080" text-anchor="end">15</text>
+<rect x="654" y="153" width="160" height="48" rx="8" fill="#ffffff" stroke="#c9ccd4" stroke-width="1.5"/>
+<text x="668" y="183" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#2d3142" text-anchor="start">documents</text>
+<text x="800" y="183" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#6b7080" text-anchor="end">10</text>
+<rect x="310" y="211" width="160" height="48" rx="8" fill="#ffffff" stroke="#c9ccd4" stroke-width="1.5"/>
+<text x="324" y="241" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#2d3142" text-anchor="start">data</text>
+<text x="456" y="241" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#6b7080" text-anchor="end">13</text>
+<rect x="482" y="211" width="160" height="48" rx="8" fill="#ffffff" stroke="#c9ccd4" stroke-width="1.5"/>
+<text x="496" y="241" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#2d3142" text-anchor="start">design</text>
+<text x="628" y="241" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#6b7080" text-anchor="end">16</text>
+<rect x="654" y="211" width="160" height="48" rx="8" fill="#ffffff" stroke="#c9ccd4" stroke-width="1.5"/>
+<text x="668" y="241" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#2d3142" text-anchor="start">visuals</text>
+<text x="800" y="241" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#6b7080" text-anchor="end">12</text>
+<rect x="310" y="269" width="160" height="48" rx="8" fill="#ffffff" stroke="#c9ccd4" stroke-width="1.5"/>
+<text x="324" y="299" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#2d3142" text-anchor="start">coding</text>
+<text x="456" y="299" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#6b7080" text-anchor="end">29</text>
+<rect x="482" y="269" width="160" height="48" rx="8" fill="#ffffff" stroke="#c9ccd4" stroke-width="1.5"/>
+<text x="496" y="299" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#2d3142" text-anchor="start">languages</text>
+<text x="628" y="299" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#6b7080" text-anchor="end">29</text>
+<rect x="654" y="269" width="160" height="48" rx="8" fill="#ffffff" stroke="#c9ccd4" stroke-width="1.5"/>
+<text x="668" y="299" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#2d3142" text-anchor="start">web</text>
+<text x="800" y="299" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#6b7080" text-anchor="end">10</text>
+<rect x="310" y="327" width="160" height="48" rx="8" fill="#ffffff" stroke="#c9ccd4" stroke-width="1.5"/>
+<text x="324" y="357" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#2d3142" text-anchor="start">security</text>
+<text x="456" y="357" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#6b7080" text-anchor="end">13</text>
+<rect x="482" y="327" width="160" height="48" rx="8" fill="#ffffff" stroke="#c9ccd4" stroke-width="1.5"/>
+<text x="496" y="357" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#2d3142" text-anchor="start">games</text>
+<text x="628" y="357" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#6b7080" text-anchor="end">48</text>
+<rect x="654" y="327" width="160" height="48" rx="8" fill="#ffffff" stroke="#c9ccd4" stroke-width="1.5"/>
+<text x="668" y="357" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#2d3142" text-anchor="start">making</text>
+<text x="800" y="357" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#6b7080" text-anchor="end">14</text>
+<rect x="310" y="385" width="160" height="48" rx="8" fill="#ffffff" stroke="#c9ccd4" stroke-width="1.5"/>
+<text x="324" y="415" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#2d3142" text-anchor="start">marketing</text>
+<text x="456" y="415" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#6b7080" text-anchor="end">19</text>
+<rect x="482" y="385" width="160" height="48" rx="8" fill="#ffffff" stroke="#c9ccd4" stroke-width="1.5"/>
+<text x="496" y="415" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#2d3142" text-anchor="start">business</text>
+<text x="628" y="415" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#6b7080" text-anchor="end">18</text>
+<rect x="654" y="385" width="160" height="48" rx="8" fill="#ffffff" stroke="#c9ccd4" stroke-width="1.5"/>
+<text x="668" y="415" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#2d3142" text-anchor="start">career</text>
+<text x="800" y="415" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#6b7080" text-anchor="end">10</text>
+<rect x="310" y="443" width="160" height="48" rx="8" fill="#bf4520" stroke="#bf4520" stroke-width="1.5"/>
+<text x="324" y="473" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#ffffff" text-anchor="start">life</text>
+<text x="456" y="473" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#ffffff" text-anchor="end">14</text>
+<rect x="482" y="443" width="160" height="48" rx="8" fill="#ffffff" stroke="#c9ccd4" stroke-width="1.5"/>
+<text x="496" y="473" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#2d3142" text-anchor="start">notes</text>
+<text x="628" y="473" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#6b7080" text-anchor="end">4</text>
+<rect x="654" y="443" width="160" height="48" rx="8" fill="#ffffff" stroke="#c9ccd4" stroke-width="1.5"/>
+<text x="668" y="473" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#2d3142" text-anchor="start">ai</text>
+<text x="800" y="473" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#6b7080" text-anchor="end">10</text>
+<path d="M822 296H853" stroke="#2d3142" stroke-width="1.8"/><path d="M852 290L862 296L852 302Z" fill="#2d3142"/>
+<rect x="870" y="160" width="290" height="272" rx="8" fill="#ffffff" stroke="#bf4520" stroke-width="2"/>
+<text x="894" y="200" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#bf4520" text-anchor="start">scam-check</text>
+<path d="M895 235l5 5l9 -11" fill="none" stroke="#2d3142" stroke-width="2"/>
+<text x="920" y="240" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#2d3142" text-anchor="start">What does it want?</text>
+<path d="M895 269l5 5l9 -11" fill="none" stroke="#2d3142" stroke-width="2"/>
+<text x="920" y="274" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#2d3142" text-anchor="start">Is there pressure?</text>
+<path d="M895 303l5 5l9 -11" fill="none" stroke="#2d3142" stroke-width="2"/>
+<text x="920" y="308" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#2d3142" text-anchor="start">Who really sent it?</text>
+<path d="M895 337l5 5l9 -11" fill="none" stroke="#2d3142" stroke-width="2"/>
+<text x="920" y="342" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#2d3142" text-anchor="start">Does it fit your account?</text>
+<path d="M894 366H1136" stroke="#c9ccd4"/>
+<text x="894" y="400" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#2d3142" text-anchor="start">A clear answer and next step</text>
+<text x="40" y="528" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#6b7080" text-anchor="start">336 guides are stored. Only the one that is needed gets read, so Claude stays fast.</text>
+</svg>

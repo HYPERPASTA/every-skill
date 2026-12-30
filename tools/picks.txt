@@ -1,0 +1,343 @@
+# Selection list. Lines: "== folder | Title | when to open this category"
+# then "owner/repo | skill name or path | when to use it | optional new name"
+== thinking | Thinking and planning | ideas, decisions, plans, unclear requests, priorities
+mattpocock/skills | grilling | question the user hard about a plan before building
+addyosmani/agent-skills | interview-me | find out what the user really wants when the request is vague
+addyosmani/agent-skills | idea-refine | turn a rough idea into a sharp concept
+lyndonkl/claude | brainstorm-diverge-converge | generate many ideas, group them, pick the best
+lyndonkl/claude | decision-matrix | compare options against weighted criteria
+lyndonkl/claude | estimation-fermi | quick estimate of an unknown number
+lyndonkl/claude | scout-mindset-bias-check | check a belief or judgement for bias
+lyndonkl/claude | postmortem | learn from something that went wrong
+tjboudreaux/cc-thinking-skills | thinking-first-principles | rebuild a problem from basic facts
+tjboudreaux/cc-thinking-skills | thinking-five-whys-plus | find the root cause of a non-code problem
+tjboudreaux/cc-thinking-skills | thinking-pre-mortem | imagine the plan failed and find out why
+tjboudreaux/cc-thinking-skills | thinking-second-order | see the later effects of a choice
+tjboudreaux/cc-thinking-skills | thinking-reversibility | decide how carefully to decide
+tjboudreaux/cc-thinking-skills | thinking-systems | feedback loops, recurring problems in a system
+tjboudreaux/cc-thinking-skills | thinking-steel-manning | argue the strongest opposing view
+mattpocock/skills | to-questionnaire | turn an open decision into questions for someone else
+== research | Research and fact-checking | finding things out, checking claims, papers, sources, science
+samber/cc-skills | deep-research | thorough cited report on any topic
+github/awesome-copilot | doublecheck | verify claims in a text against sources
+magnus919/agent-skills | research-methodology | plan and judge a rigorous investigation
+affaan-m/ecc | market-research | market, competitor or company research
+K-Dense-AI/scientific-agent-skills | literature-review | systematic review of academic papers
+K-Dense-AI/scientific-agent-skills | scientific-critical-thinking | judge the quality of evidence and studies
+K-Dense-AI/scientific-agent-skills | peer-review | review a manuscript or grant
+K-Dense-AI/scientific-agent-skills | scientific-writing | write a scientific paper or section
+K-Dense-AI/scientific-agent-skills | citation-management | find, check and format citations
+K-Dense-AI/scientific-agent-skills | experimental-design | design an experiment before collecting data
+K-Dense-AI/scientific-agent-skills | hypothesis-generation | turn observations into testable hypotheses
+anthropics/claude-plugins-official | math-olympiad | hard competition or proof mathematics
+emaynard/claude-family-history-research-skill | family-history-planning | genealogy and family history research
+== learning | Learning and studying | learning a topic, exams, homework, memorising, being taught
+magnus919/agent-skills | teach-me | be taught a subject with practice and feedback
+janestreet/agent_skills | socratic-tutor | be led to the answer by questions
+github/awesome-copilot | exam-ready | prepare for an exam from notes and a syllabus
+lyndonkl/claude | memory-retrieval-learning | spaced repetition and long-term study plan
+p-severin/skills | create-flashcards | make good flashcards from material
+p-severin/skills | explain | understand how a mechanism works
+softaworks/agent-toolkit | ship-learn-next | turn a video or article into an action plan
+== writing | Writing and communication | articles, emails, editing, translation, speeches, difficult talks
+blader/humanizer | humanizer | remove AI-sounding style from a text
+softaworks/agent-toolkit | writing-clearly-and-concisely | clear prose by Strunk's rules
+anthropics/skills | internal-comms | status reports, newsletters, company updates
+magnus919/agent-skills | writers-helper | any fiction or non-fiction project, start to finish
+samber/cc-skills | technical-article-writer | technical blog post or tutorial
+samber/cc-skills | press-release-writer | press release
+samber/cc-skills | linkedin-ghostwriting | LinkedIn posts
+refoundai/lenny-skills | public-speaking | prepare a talk or speech
+refoundai/lenny-skills | written-communication | memos and messages that get decisions
+softaworks/agent-toolkit | professional-communication | work emails and team messages
+softaworks/agent-toolkit | difficult-workplace-conversations | prepare for a hard talk at work
+softaworks/agent-toolkit | feedback-mastery | give feedback well
+samber/cc-skills | influence-and-negotiation | negotiate or persuade
+phuryn/pm-skills | summarize-meeting | meeting transcript to notes and actions
+own | translate | translate text or a file
+magnus919/agent-skills | copy-editor | correct grammar, consistency and style
+== stories | Stories, poems and songs | novels, scenes, characters, screenplays, poems, lyrics
+danjdewhurst/story-skills | premise-workshop | test and sharpen a story idea
+danjdewhurst/story-skills | plot-structure | acts, beats, pacing, outline
+danjdewhurst/story-skills | character-management | characters and relationships
+danjdewhurst/story-skills | worldbuilding | places, factions, magic, technology
+danjdewhurst/story-skills | scene-craft | plan a strong scene
+danjdewhurst/story-skills | chapter-writing | draft a chapter or continue a story
+danjdewhurst/story-skills | line-editing | line edit fiction and keep the voice
+danjdewhurst/story-skills | revision-continuity | find plot holes and continuity errors
+danjdewhurst/story-skills | verse-craft | poems, limericks, haiku, metre and rhyme
+danjdewhurst/story-skills | interactive-fiction | choose-your-own-adventure, Ink, Twine
+danjdewhurst/story-skills | story-init | set up a book project
+danjdewhurst/story-skills | story-maintenance | counts, checks and repairs in a book project
+danjdewhurst/story-skills | publishing | self-publish a book
+bitwize-music-studio/claude-ai-music-skills | lyric-writer | write song lyrics
+own | video-script | script for YouTube, shorts or a voice-over
+== documents | Documents and files | Word, PDF, PowerPoint, Excel, ebooks, converting, organising files
+anthropics/skills | docx | Word documents
+anthropics/skills | pdf | read, make, merge, split or fill PDFs
+anthropics/skills | pptx | PowerPoint slides
+anthropics/skills | xlsx | Excel and CSV spreadsheets
+anthropics/skills | theme-factory | matching colours and fonts for slides or documents
+affaan-m/ecc | frontend-slides | animated slides in the browser
+smerchek/claude-epub-skill | markdown-to-epub-converter | make an EPUB ebook
+K-Dense-AI/scientific-agent-skills | markitdown | convert files to Markdown
+lyndonkl/claude | markdown-to-pdf | Markdown report to PDF
+own | file-organizer | sort, rename and de-duplicate a messy folder
+== data | Data and charts | analysing data, statistics, SQL, charts, dashboards, machine learning
+anthropics/knowledge-work-plugins | analyze | answer a question from data | analyze-data
+anthropics/knowledge-work-plugins | explore-data | first look at a new dataset
+anthropics/knowledge-work-plugins | validate-data | check an analysis before sharing it
+anthropics/knowledge-work-plugins | statistical-analysis | statistics and significance
+anthropics/knowledge-work-plugins | data-visualization | choose and make the right chart
+anthropics/knowledge-work-plugins | build-dashboard | interactive HTML dashboard
+anthropics/knowledge-work-plugins | sql-queries | write SQL for any database
+magnus919/agent-skills | data-cleaning | clean messy data
+wshobson/agents | data-storytelling | present findings to people
+lyndonkl/claude | d3-visualization | custom interactive charts with D3
+K-Dense-AI/scientific-agent-skills | scikit-learn | classic machine learning in Python
+K-Dense-AI/scientific-agent-skills | matplotlib | detailed plots in Python
+K-Dense-AI/scientific-agent-skills | polars | fast data tables in Python
+== design | Design and interfaces | websites, apps, UI, animation, branding, making things look good
+anthropics/skills | frontend-design | distinctive look for a new page or app
+emilkowalski/skills | emil-design-eng | animation and small details that feel right
+emilkowalski/skills | apple-design | Apple-like interface and motion
+emilkowalski/skills | improve-animations | fix existing motion
+emilkowalski/skills | animation-vocabulary | name the effect the user describes
+emilkowalski/skills | gestures | drag, swipe and sheets
+emilkowalski/skills | mobile-native | make a web app feel native on a phone
+emilkowalski/skills | break-ui | test a layout with extreme content
+emilkowalski/skills | fix-layout-shift | stop things jumping around
+emilkowalski/skills | pick-ui-library | choose a UI library
+wondelai/skills | refactoring-ui | practical visual design rules
+wondelai/skills | ux-heuristics | find usability problems
+wondelai/skills | web-typography | choose and set type
+anthropics/claude-plugins-official | playground | interactive explorer page for a topic
+anthropics/knowledge-work-plugins | design-critique | feedback on a screen or mockup
+magnus919/agent-skills | brand-designer | brand identity: logo rules, colours, voice
+== visuals | Pictures, video and sound | art, posters, diagrams, image editing, video editing, animation, audio
+anthropics/skills | canvas-design | poster or art as PNG or PDF
+anthropics/skills | algorithmic-art | generative art with code
+anthropics/skills | slack-gif-creator | small animated GIF | gif-creator
+cathrynlavery/diagram-design | diagram-design | beautiful diagram for people to look at
+softaworks/agent-toolkit | mermaid-diagrams | quick diagram as text
+github/awesome-copilot | excalidraw-diagram-generator | hand-drawn style diagram
+kajisho5/ffmpeg-skill | ffmpeg-skill | cut, join, convert, caption video and audio
+affaan-m/ecc | manim-video | animated maths or concept explainer
+github/awesome-copilot | image-manipulation-image-magick | resize, convert, batch-edit images | image-magick
+magnus919/agent-skills | color-management | colour profiles and correct colour
+magnus919/agent-skills | infographic | infographic or visual explainer
+magnus919/agent-skills | youtube-thumbnail | video thumbnail
+== coding | Coding: how to work | planning, writing, debugging, reviewing and cleaning up code
+obra/superpowers | brainstorming | design a feature before coding
+addyosmani/agent-skills | spec-driven-development | write a spec first
+obra/superpowers | writing-plans | plan a multi-step change
+obra/superpowers | executing-plans | carry out a written plan
+addyosmani/agent-skills | incremental-implementation | build in small tested steps
+mattpocock/skills | prototype | throwaway prototype to answer a question
+obra/superpowers | systematic-debugging | any bug, failure or odd behaviour
+mattpocock/skills | diagnosing-bugs | hard bugs and slowdowns
+obra/superpowers | test-driven-development | write the test first
+obra/superpowers | verification-before-completion | prove it works before saying done
+mattpocock/skills | code-review | review a change
+obra/superpowers | receiving-code-review | handle review comments
+addyosmani/agent-skills | code-simplification | make code simpler, same behaviour
+softaworks/agent-toolkit | reducing-entropy | delete code, shrink a codebase
+mattpocock/skills | codebase-design | design good modules
+mattpocock/skills | improve-codebase-architecture | find structural problems in a repo
+alirezarezvani/claude-skills | codebase-onboarding | understand an unfamiliar repo
+addyosmani/agent-skills | api-and-interface-design | design an API
+addyosmani/agent-skills | performance-optimization | make it faster by measuring
+addyosmani/agent-skills | source-driven-development | code from official documentation
+addyosmani/agent-skills | documentation-and-adrs | document decisions
+softaworks/agent-toolkit | crafting-effective-readmes | write a README
+alirezarezvani/claude-skills | changelog-generator | release notes and version number
+softaworks/agent-toolkit | commit-work | good git commits
+addyosmani/agent-skills | git-workflow-and-versioning | branches, merges and conflicts
+obra/superpowers | using-git-worktrees | separate workspace for a feature
+obra/superpowers | finishing-a-development-branch | merge, PR or clean up a branch
+obra/superpowers | dispatching-parallel-agents | split work over several agents
+mattpocock/skills | handoff | summary for a fresh session
+== languages | Coding: languages and frameworks | rules and pitfalls for one language or framework
+jeffallan/claude-skills | python-pro | Python
+trailofbits/skills | modern-python | Python project setup with uv and ruff
+wshobson/agents | python-testing-patterns | Python tests with pytest
+jeffallan/claude-skills | fastapi-expert | FastAPI
+jeffallan/claude-skills | django-expert | Django
+jeffallan/claude-skills | javascript-pro | JavaScript
+jeffallan/claude-skills | typescript-pro | TypeScript
+wshobson/agents | typescript-advanced-types | hard TypeScript types
+vercel-labs/agent-skills | vercel-react-best-practices | React and Next.js speed | react-best-practices
+vercel-labs/agent-skills | vercel-composition-patterns | React component structure | react-composition
+vercel-labs/agent-skills | vercel-react-native-skills | React Native and Expo | react-native
+jeffallan/claude-skills | nextjs-developer | Next.js App Router
+jeffallan/claude-skills | vue-expert | Vue
+jeffallan/claude-skills | rust-engineer | Rust
+jeffallan/claude-skills | golang-pro | Go
+jeffallan/claude-skills | cpp-pro | C++
+jeffallan/claude-skills | csharp-developer | C# and .NET
+jeffallan/claude-skills | java-architect | Java and Spring
+jeffallan/claude-skills | kotlin-specialist | Kotlin and Android
+emilkowalski/skills | write-swift | Swift
+jeffallan/claude-skills | flutter-expert | Flutter
+jeffallan/claude-skills | php-pro | PHP
+jeffallan/claude-skills | embedded-systems | microcontrollers and firmware
+wshobson/agents | bash-defensive-patterns | safe Bash scripts
+github/awesome-copilot | batch-files | Windows .bat and .cmd
+supabase/agent-skills | supabase-postgres-best-practices | Postgres | postgres-best-practices
+github/awesome-copilot | sql-optimization | slow SQL
+softaworks/agent-toolkit | database-schema-designer | design database tables
+samber/cc-skills | chrome-extension | browser extension
+== web | Web, testing and browsers | web quality, SEO basics, accessibility, automated tests, driving a browser
+anthropics/skills | webapp-testing | test a local web app with Playwright
+microsoft/playwright-cli | playwright-cli | drive a browser from the command line
+addyosmani/web-quality-skills | web-quality-audit | full quality check of a site
+addyosmani/web-quality-skills | core-web-vitals | loading speed scores
+addyosmani/web-quality-skills | accessibility | usable for everyone, WCAG
+addyosmani/web-quality-skills | seo | technical SEO
+addyosmani/web-quality-skills | performance | make a website load faster
+addyosmani/web-quality-skills | best-practices | modern and safe web code
+affaan-m/ecc | windows-desktop-e2e | automated tests for Windows programs
+kepano/obsidian-skills | defuddle | clean text from a web page
+== security | Security and running software | security review, dependencies, Docker, CI, releases, home servers
+cloudflare/security-audit-skill | security-audit | find vulnerabilities in your own code
+addyosmani/agent-skills | security-and-hardening | write secure code
+trailofbits/skills | supply-chain-risk-auditor | risky dependencies
+trailofbits/skills | property-based-testing | find edge cases automatically
+trailofbits/skills | differential-review | security review of a change
+alirezarezvani/claude-skills | dependency-auditor | outdated or vulnerable packages
+affaan-m/ecc | docker-patterns | Docker and Compose
+addyosmani/agent-skills | ci-cd-and-automation | build and deploy pipelines
+addyosmani/agent-skills | observability-and-instrumentation | logs, metrics and traces
+addyosmani/agent-skills | shipping-and-launch | release safely
+addyosmani/agent-skills | deprecation-and-migration | replace old systems
+affaan-m/ecc | database-migrations | change a live database safely
+affaan-m/ecc | homelab-network-setup | home network and home server
+== games | Games and rendering | game design, engines, graphics, mods
+HYPERPASTA/game-craft-skills | * | see each line
+gamedev-skills/awesome-gamedev-agent-skills | game-jam | finish a game in a short time
+gamedev-skills/awesome-gamedev-agent-skills | game-ai | enemies and pathfinding
+gamedev-skills/awesome-gamedev-agent-skills | procedural-gen | generated worlds and levels
+gamedev-skills/awesome-gamedev-agent-skills | save-systems | saving and loading
+gamedev-skills/awesome-gamedev-agent-skills | dialogue-systems | branching dialogue
+gamedev-skills/awesome-gamedev-agent-skills | physics-tuning | physics that feels right
+gamedev-skills/awesome-gamedev-agent-skills | godot-gdscript | Godot scripting
+gamedev-skills/awesome-gamedev-agent-skills | godot-nodes-scenes | Godot scenes
+gamedev-skills/awesome-gamedev-agent-skills | godot-3d-essentials | Godot 3D
+gamedev-skills/awesome-gamedev-agent-skills | unity-csharp-scripting | Unity scripting
+gamedev-skills/awesome-gamedev-agent-skills | unity-physics | Unity physics
+gamedev-skills/awesome-gamedev-agent-skills | unreal-blueprints | Unreal Blueprints
+gamedev-skills/awesome-gamedev-agent-skills | unreal-cpp-gameplay | Unreal C++
+gamedev-skills/awesome-gamedev-agent-skills | roblox-luau | Roblox scripting
+gamedev-skills/awesome-gamedev-agent-skills | roblox-studio-workflow | Roblox Studio projects
+gamedev-skills/awesome-gamedev-agent-skills | phaser-core | 2D browser games with Phaser
+gamedev-skills/awesome-gamedev-agent-skills | pygame-core | Python games
+gamedev-skills/awesome-gamedev-agent-skills | steam-publish | release on Steam
+gamedev-skills/awesome-gamedev-agent-skills | itch-publish | release on itch.io
+cloudai-x/threejs-skills | threejs-fundamentals | three.js basics
+cloudai-x/threejs-skills | threejs-materials | three.js materials
+cloudai-x/threejs-skills | threejs-lighting | three.js light and shadow
+cloudai-x/threejs-skills | threejs-shaders | three.js shaders
+cloudai-x/threejs-skills | threejs-postprocessing | three.js effects
+cloudai-x/threejs-skills | threejs-performance | three.js speed
+jahrome907/minecraft-agent-skills | minecraft-modding | Minecraft mods
+jahrome907/minecraft-agent-skills | minecraft-datapack | Minecraft datapacks
+jahrome907/minecraft-agent-skills | minecraft-resource-pack | Minecraft textures and models
+jahrome907/minecraft-agent-skills | minecraft-world-generation | Minecraft biomes and structures
+jahrome907/minecraft-agent-skills | minecraft-plugin-dev | Paper and Bukkit plugins
+jahrome907/minecraft-agent-skills | minecraft-server-admin | run a Minecraft server
+== making | 3D, printing and electronics | CAD, 3D printing, Blender, circuits, smart home
+github/awesome-copilot | 3d-printing | design parts that print well
+earthtojake/text-to-cad | skills/cad | parametric CAD models in code
+earthtojake/text-to-cad | skills/engineering-drawing | technical drawing of a part
+mitsuhiko/agent-stuff | openscad | OpenSCAD models
+github/awesome-copilot | freecad-scripts | FreeCAD macros
+roble3/cc-blender-skill | text-to-blender | build a Blender scene from a description, read first
+roble3/cc-blender-skill | blender-modeling | model in Blender
+roble3/cc-blender-skill | blender-materials | materials in Blender
+roble3/cc-blender-skill | blender-lighting | lighting in Blender
+roble3/cc-blender-skill | blender-animation | animation in Blender
+roble3/cc-blender-skill | blender-rendering | render settings in Blender
+magnus919/agent-skills | electronics | design and debug circuits
+magnus919/agent-skills | esp32-development | ESP32 boards
+homeassistant-ai/skills | home-assistant-best-practices | Home Assistant automations
+== marketing | Marketing and selling | copy, ads, SEO content, social media, launches, pricing
+coreyhaines31/marketingskills | product-marketing | describe the product once, first step for the others
+coreyhaines31/marketingskills | copywriting | marketing copy for pages
+coreyhaines31/marketingskills | copy-editing | improve existing copy
+coreyhaines31/marketingskills | content-strategy | what content to make
+coreyhaines31/marketingskills | social | social media posts and calendar
+coreyhaines31/marketingskills | emails | email sequences
+coreyhaines31/marketingskills | cold-email | outreach email
+coreyhaines31/marketingskills | ads | paid ads
+coreyhaines31/marketingskills | ad-creative | ad texts and visuals
+coreyhaines31/marketingskills | seo-audit | why a site does not rank
+coreyhaines31/marketingskills | ai-seo | be found by AI search
+coreyhaines31/marketingskills | cro | turn more visitors into users
+coreyhaines31/marketingskills | launch | product launch
+coreyhaines31/marketingskills | pricing | set a price
+coreyhaines31/marketingskills | marketing-ideas | ideas to grow
+coreyhaines31/marketingskills | marketing-psychology | why people buy
+coreyhaines31/marketingskills | ab-testing | plan an A/B test
+alirezarezvani/claude-skills | app-store-optimization | App Store and Google Play listing
+softaworks/agent-toolkit | domain-name-brainstormer | domain and project names
+== business | Business, product and work | startup ideas, product specs, finance, legal reading, teams
+refoundai/lenny-skills | evaluating-startup-ideas | is this business idea good
+wondelai/skills | mom-test | ask customers useful questions
+wondelai/skills | hundred-million-offers | make a stronger offer
+phuryn/pm-skills | lean-canvas | business model on one page
+phuryn/pm-skills | market-sizing | size of a market
+phuryn/pm-skills | competitor-analysis | compare competitors
+phuryn/pm-skills | create-prd | product requirements document
+phuryn/pm-skills | user-stories | user stories
+phuryn/pm-skills | prioritization-frameworks | choose what to build first
+phuryn/pm-skills | swot-analysis | SWOT
+magnus919/agent-skills | financial-modeling | business financial model
+anthropics/knowledge-work-plugins | financial-statements | income statement, balance sheet
+magnus919/agent-skills | meetings | plan and run a meeting
+refoundai/lenny-skills | goal-setting-okrs | goals and OKRs
+refoundai/lenny-skills | managing-up | work well with a manager
+anthropics/knowledge-work-plugins | small-business/skills/contract-review | explain the risks in a contract
+anthropics/knowledge-work-plugins | proposal-builder | proposal, estimate or quote
+refoundai/lenny-skills | fundraising | raise money and pitch investors
+== career | Jobs and career | CV, cover letter, interviews, salary
+paramchoudhary/resumeskills | resume-tailor | fit a CV to a job
+paramchoudhary/resumeskills | resume-ats-optimizer | pass automatic CV filters
+paramchoudhary/resumeskills | resume-bullet-writer | stronger CV lines
+paramchoudhary/resumeskills | cover-letter-generator | cover letter
+paramchoudhary/resumeskills | linkedin-profile-optimizer | LinkedIn profile
+paramchoudhary/resumeskills | job-description-analyzer | read a job advert
+magnus919/agent-skills | job-interview-coaching | practise an interview
+paramchoudhary/resumeskills | salary-negotiation-prep | negotiate pay
+paramchoudhary/resumeskills | offer-comparison-analyzer | compare job offers
+paramchoudhary/resumeskills | academic-cv-builder | academic CV
+== life | Everyday life | money, travel, cooking, plants, habits, scams, focus
+magnus919/agent-skills | travel-guide | plan a trip
+lyndonkl/claude | chef-assistant | cook and learn why it works
+magnus919/agent-skills | houseplants | indoor plants
+magnus919/agent-skills | life-coach | goals, habits and transitions
+alirezarezvani/claude-skills | deep-work | plan focused time
+magnus919/agent-skills | daily-life-discovery | find where AI could help day to day
+magnus919/agent-skills | genius-life | creative blocks and creative habits
+own | personal-budget | spending, subscriptions, debt and savings
+own | meal-plan | meals for a week with a shopping list
+own | workout-plan | training plan
+own | buying-guide | choose a product or a gift
+own | scam-check | is this message, shop or offer a scam
+own | home-repair | fix something at home
+own | windows-pc-help | slow, crashing or broken Windows PC
+== notes | Notes and knowledge | Obsidian, note vaults, canvases
+kepano/obsidian-skills | obsidian-markdown | Obsidian notes
+kepano/obsidian-skills | obsidian-bases | Obsidian databases
+kepano/obsidian-skills | obsidian-cli | control Obsidian from commands
+kepano/obsidian-skills | json-canvas | canvas files and mind maps
+== ai | Claude, prompts and agents | making skills, prompts, MCP servers, saving tokens
+anthropics/skills | skill-creator | make or improve a skill
+mattpocock/skills | writing-for-agents | write instructions for AI
+wshobson/agents | prompt-engineering-patterns | better prompts
+addyosmani/agent-skills | context-engineering | give an agent the right context
+anthropics/skills | mcp-builder | build an MCP server
+anthropics/claude-plugins-official | claude-md-improver | improve a CLAUDE.md file
+anthropics/claude-plugins-official | claude-automation-recommender | which Claude Code automations fit a project
+alirezarezvani/claude-skills | book-to-skill | turn a book or documents into a skill
+juliusbrussee/caveman | skills/caveman | very short answers, saves tokens | caveman
+vercel-labs/skills | find-skills | search the internet for more skills

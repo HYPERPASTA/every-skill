@@ -1,0 +1,52 @@
+# Games and rendering
+
+Read `library/games/<name>/GUIDE.md` for the one or two that fit.
+
+- **game-assets**: Builds and checks game asset pipelines
+- **game-audio**: Builds game sound
+- **game-engine**: Supplies version-specific pitfalls and current APIs for three.js, Godot, Unity and Unreal
+- **game-netcode**: Designs and debugs multiplayer game networking
+- **game-balance**: Tunes game numbers
+- **game-concept**: Turns a game idea into a one-page design with core loop, pillars, scope and the riskiest thing to prototype fi
+- **game-feel**: Improves how a game feels to control
+- **game-ui**: Designs game HUDs, menus, onboarding, settings and accessibility
+- **level-design**: Designs, blocks out, generates or reviews game levels and worlds
+- **playtest**: Plans and runs playtests and automated game tests
+- **frame-perf**: Finds why a game or renderer is slow or stutters, and fixes the real bottleneck
+- **gpu-api**: Guides low-level Direct3D 12, Vulkan and WebGPU work
+- **lighting-look**: Sets up or fixes lighting, exposure, tone mapping, shadows, GI and colour grading in a 3D scene
+- **make-it-real**: Turns vague visual requests ("make it more realistic", "more detailed", "better graphics", "shinier") into con
+- **render-debug**: Finds the cause of visual artifacts
+- **shader-write**: Writes, ports or reviews HLSL, GLSL, WGSL, TSL or engine shaders, including noise, water, foliage, post effect
+- **temporal-upscale**: Integrates or fixes TAA, DLSS, FSR, XeSS, TSR and frame generation, including jitter, motion vectors, mip bias
+- **game-jam**: finish a game in a short time
+- **game-ai**: enemies and pathfinding
+- **procedural-gen**: generated worlds and levels
+- **save-systems**: saving and loading
+- **dialogue-systems**: branching dialogue
+- **physics-tuning**: physics that feels right
+- **godot-gdscript**: Godot scripting
+- **godot-nodes-scenes**: Godot scenes
+- **godot-3d-essentials**: Godot 3D
+- **unity-csharp-scripting**: Unity scripting
+- **unity-physics**: Unity physics
+- **unreal-blueprints**: Unreal Blueprints
+- **unreal-cpp-gameplay**: Unreal C++
+- **roblox-luau**: Roblox scripting
+- **roblox-studio-workflow**: Roblox Studio projects
+- **phaser-core**: 2D browser games with Phaser
+- **pygame-core**: Python games
+- **steam-publish**: release on Steam
+- **itch-publish**: release on itch.io
+- **threejs-fundamentals**: three.js basics
+- **threejs-materials**: three.js materials
+- **threejs-lighting**: three.js light and shadow
+- **threejs-shaders**: three.js shaders
+- **threejs-postprocessing**: three.js effects
+- **threejs-performance**: three.js speed
+- **minecraft-modding**: Minecraft mods
+- **minecraft-datapack**: Minecraft datapacks
+- **minecraft-resource-pack**: Minecraft textures and models
+- **minecraft-world-generation**: Minecraft biomes and structures
+- **minecraft-plugin-dev**: Paper and Bukkit plugins
+- **minecraft-server-admin**: run a Minecraft server

@@ -1,0 +1,4 @@
+Source: https://github.com/vercel-labs/agent-skills
+Commit: 18e8440f8e9eebe072fe1617bf19af957e942a97
+
+No licence file at the top of the repository. Its README or the skill folder states the licence.

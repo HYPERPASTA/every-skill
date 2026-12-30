@@ -1,0 +1,2270 @@
+{
+ "repos": {
+  "addyosmani/agent-skills": {
+   "commit": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
+   "skills": [
+    {
+     "name": "interview-me",
+     "category": "thinking",
+     "path": "skills/interview-me",
+     "files": 1
+    },
+    {
+     "name": "idea-refine",
+     "category": "thinking",
+     "path": "skills/idea-refine",
+     "files": 5
+    },
+    {
+     "name": "spec-driven-development",
+     "category": "coding",
+     "path": "skills/spec-driven-development",
+     "files": 1
+    },
+    {
+     "name": "incremental-implementation",
+     "category": "coding",
+     "path": "skills/incremental-implementation",
+     "files": 2
+    },
+    {
+     "name": "code-simplification",
+     "category": "coding",
+     "path": "skills/code-simplification",
+     "files": 1
+    },
+    {
+     "name": "api-and-interface-design",
+     "category": "coding",
+     "path": "skills/api-and-interface-design",
+     "files": 1
+    },
+    {
+     "name": "performance-optimization",
+     "category": "coding",
+     "path": "skills/performance-optimization",
+     "files": 3
+    },
+    {
+     "name": "source-driven-development",
+     "category": "coding",
+     "path": "skills/source-driven-development",
+     "files": 1
+    },
+    {
+     "name": "documentation-and-adrs",
+     "category": "coding",
+     "path": "skills/documentation-and-adrs",
+     "files": 1
+    },
+    {
+     "name": "git-workflow-and-versioning",
+     "category": "coding",
+     "path": "skills/git-workflow-and-versioning",
+     "files": 2
+    },
+    {
+     "name": "security-and-hardening",
+     "category": "security",
+     "path": "skills/security-and-hardening",
+     "files": 3
+    },
+    {
+     "name": "ci-cd-and-automation",
+     "category": "security",
+     "path": "skills/ci-cd-and-automation",
+     "files": 1
+    },
+    {
+     "name": "observability-and-instrumentation",
+     "category": "security",
+     "path": "skills/observability-and-instrumentation",
+     "files": 2
+    },
+    {
+     "name": "shipping-and-launch",
+     "category": "security",
+     "path": "skills/shipping-and-launch",
+     "files": 5
+    },
+    {
+     "name": "deprecation-and-migration",
+     "category": "security",
+     "path": "skills/deprecation-and-migration",
+     "files": 1
+    },
+    {
+     "name": "context-engineering",
+     "category": "ai",
+     "path": "skills/context-engineering",
+     "files": 2
+    }
+   ]
+  },
+  "addyosmani/web-quality-skills": {
+   "commit": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+   "skills": [
+    {
+     "name": "web-quality-audit",
+     "category": "web",
+     "path": "skills/web-quality-audit",
+     "files": 2
+    },
+    {
+     "name": "core-web-vitals",
+     "category": "web",
+     "path": "skills/core-web-vitals",
+     "files": 4
+    },
+    {
+     "name": "accessibility",
+     "category": "web",
+     "path": "skills/accessibility",
+     "files": 3
+    },
+    {
+     "name": "seo",
+     "category": "web",
+     "path": "skills/seo",
+     "files": 2
+    },
+    {
+     "name": "performance",
+     "category": "web",
+     "path": "skills/performance",
+     "files": 3
+    },
+    {
+     "name": "best-practices",
+     "category": "web",
+     "path": "skills/best-practices",
+     "files": 2
+    }
+   ]
+  },
+  "affaan-m/ecc": {
+   "commit": "e6e43109fa6c1226ccdfa479bb968d3fa311b21e",
+   "skills": [
+    {
+     "name": "market-research",
+     "category": "research",
+     "path": "skills/market-research",
+     "files": 1
+    },
+    {
+     "name": "frontend-slides",
+     "category": "documents",
+     "path": "skills/frontend-slides",
+     "files": 7
+    },
+    {
+     "name": "manim-video",
+     "category": "visuals",
+     "path": "skills/manim-video",
+     "files": 2
+    },
+    {
+     "name": "windows-desktop-e2e",
+     "category": "web",
+     "path": "skills/windows-desktop-e2e",
+     "files": 1
+    },
+    {
+     "name": "docker-patterns",
+     "category": "security",
+     "path": "skills/docker-patterns",
+     "files": 1
+    },
+    {
+     "name": "database-migrations",
+     "category": "security",
+     "path": "skills/database-migrations",
+     "files": 3
+    },
+    {
+     "name": "homelab-network-setup",
+     "category": "security",
+     "path": "skills/homelab-network-setup",
+     "files": 1
+    }
+   ]
+  },
+  "alirezarezvani/claude-skills": {
+   "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+   "skills": [
+    {
+     "name": "codebase-onboarding",
+     "category": "coding",
+     "path": "engineering/skills/codebase-onboarding",
+     "files": 4
+    },
+    {
+     "name": "changelog-generator",
+     "category": "coding",
+     "path": "engineering/skills/changelog-generator",
+     "files": 10
+    },
+    {
+     "name": "dependency-auditor",
+     "category": "security",
+     "path": "engineering/skills/dependency-auditor",
+     "files": 16
+    },
+    {
+     "name": "app-store-optimization",
+     "category": "marketing",
+     "path": "marketing-skill/skills/app-store-optimization",
+     "files": 17
+    },
+    {
+     "name": "deep-work",
+     "category": "life",
+     "path": "productivity/deep-work/skills/deep-work",
+     "files": 9
+    },
+    {
+     "name": "book-to-skill",
+     "category": "ai",
+     "path": "engineering/book-to-skill/skills/book-to-skill",
+     "files": 28
+    }
+   ]
+  },
+  "anthropics/claude-plugins-official": {
+   "commit": "c9308d8f85c0dd11919e9c9620743e5246980241",
+   "skills": [
+    {
+     "name": "math-olympiad",
+     "category": "research",
+     "path": "plugins/math-olympiad/skills/math-olympiad",
+     "files": 10
+    },
+    {
+     "name": "playground",
+     "category": "design",
+     "path": "plugins/playground/skills/playground",
+     "files": 7
+    },
+    {
+     "name": "claude-md-improver",
+     "category": "ai",
+     "path": "plugins/claude-md-management/skills/claude-md-improver",
+     "files": 4
+    },
+    {
+     "name": "claude-automation-recommender",
+     "category": "ai",
+     "path": "plugins/claude-code-setup/skills/claude-automation-recommender",
+     "files": 6
+    }
+   ]
+  },
+  "anthropics/knowledge-work-plugins": {
+   "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+   "skills": [
+    {
+     "name": "analyze-data",
+     "category": "data",
+     "path": "data/skills/analyze",
+     "files": 1
+    },
+    {
+     "name": "explore-data",
+     "category": "data",
+     "path": "data/skills/explore-data",
+     "files": 1
+    },
+    {
+     "name": "validate-data",
+     "category": "data",
+     "path": "data/skills/validate-data",
+     "files": 1
+    },
+    {
+     "name": "statistical-analysis",
+     "category": "data",
+     "path": "data/skills/statistical-analysis",
+     "files": 1
+    },
+    {
+     "name": "data-visualization",
+     "category": "data",
+     "path": "data/skills/data-visualization",
+     "files": 1
+    },
+    {
+     "name": "build-dashboard",
+     "category": "data",
+     "path": "data/skills/build-dashboard",
+     "files": 1
+    },
+    {
+     "name": "sql-queries",
+     "category": "data",
+     "path": "data/skills/sql-queries",
+     "files": 1
+    },
+    {
+     "name": "design-critique",
+     "category": "design",
+     "path": "design/skills/design-critique",
+     "files": 1
+    },
+    {
+     "name": "financial-statements",
+     "category": "business",
+     "path": "finance/skills/financial-statements",
+     "files": 1
+    },
+    {
+     "name": "contract-review",
+     "category": "business",
+     "path": "small-business/skills/contract-review",
+     "files": 6
+    },
+    {
+     "name": "proposal-builder",
+     "category": "business",
+     "path": "small-business/skills/proposal-builder",
+     "files": 6
+    }
+   ]
+  },
+  "anthropics/skills": {
+   "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+   "skills": [
+    {
+     "name": "internal-comms",
+     "category": "writing",
+     "path": "skills/internal-comms",
+     "files": 6
+    },
+    {
+     "name": "docx",
+     "category": "documents",
+     "path": "skills/docx",
+     "files": 61
+    },
+    {
+     "name": "pdf",
+     "category": "documents",
+     "path": "skills/pdf",
+     "files": 12
+    },
+    {
+     "name": "pptx",
+     "category": "documents",
+     "path": "skills/pptx",
+     "files": 58
+    },
+    {
+     "name": "xlsx",
+     "category": "documents",
+     "path": "skills/xlsx",
+     "files": 53
+    },
+    {
+     "name": "theme-factory",
+     "category": "documents",
+     "path": "skills/theme-factory",
+     "files": 13
+    },
+    {
+     "name": "frontend-design",
+     "category": "design",
+     "path": "skills/frontend-design",
+     "files": 2
+    },
+    {
+     "name": "canvas-design",
+     "category": "visuals",
+     "path": "skills/canvas-design",
+     "files": 83
+    },
+    {
+     "name": "algorithmic-art",
+     "category": "visuals",
+     "path": "skills/algorithmic-art",
+     "files": 4
+    },
+    {
+     "name": "gif-creator",
+     "category": "visuals",
+     "path": "skills/slack-gif-creator",
+     "files": 7
+    },
+    {
+     "name": "webapp-testing",
+     "category": "web",
+     "path": "skills/webapp-testing",
+     "files": 6
+    },
+    {
+     "name": "skill-creator",
+     "category": "ai",
+     "path": "skills/skill-creator",
+     "files": 18
+    },
+    {
+     "name": "mcp-builder",
+     "category": "ai",
+     "path": "skills/mcp-builder",
+     "files": 11
+    }
+   ]
+  },
+  "bitwize-music-studio/claude-ai-music-skills": {
+   "commit": "9776c4cd31b9c43470ed660b27febb57f4b65b3f",
+   "skills": [
+    {
+     "name": "lyric-writer",
+     "category": "stories",
+     "path": "skills/lyric-writer",
+     "files": 4
+    }
+   ]
+  },
+  "blader/humanizer": {
+   "commit": "4440bf266fc1958ed52729e830c0c9139f6dbfc3",
+   "skills": [
+    {
+     "name": "humanizer",
+     "category": "writing",
+     "path": "",
+     "files": 14
+    }
+   ]
+  },
+  "cathrynlavery/diagram-design": {
+   "commit": "53c31583f133f4688563c1801725712152f3729f",
+   "skills": [
+    {
+     "name": "diagram-design",
+     "category": "visuals",
+     "path": "skills/diagram-design",
+     "files": 352
+    }
+   ]
+  },
+  "cloudai-x/threejs-skills": {
+   "commit": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6",
+   "skills": [
+    {
+     "name": "threejs-fundamentals",
+     "category": "games",
+     "path": "skills/threejs-fundamentals",
+     "files": 1
+    },
+    {
+     "name": "threejs-materials",
+     "category": "games",
+     "path": "skills/threejs-materials",
+     "files": 1
+    },
+    {
+     "name": "threejs-lighting",
+     "category": "games",
+     "path": "skills/threejs-lighting",
+     "files": 1
+    },
+    {
+     "name": "threejs-shaders",
+     "category": "games",
+     "path": "skills/threejs-shaders",
+     "files": 1
+    },
+    {
+     "name": "threejs-postprocessing",
+     "category": "games",
+     "path": "skills/threejs-postprocessing",
+     "files": 1
+    },
+    {
+     "name": "threejs-performance",
+     "category": "games",
+     "path": "skills/threejs-performance",
+     "files": 1
+    }
+   ]
+  },
+  "cloudflare/security-audit-skill": {
+   "commit": "ff8913ca900023b4b50b7d0db54fb9c321d7d29f",
+   "skills": [
+    {
+     "name": "security-audit",
+     "category": "security",
+     "path": "skills/security-audit",
+     "files": 65
+    }
+   ]
+  },
+  "coreyhaines31/marketingskills": {
+   "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+   "skills": [
+    {
+     "name": "product-marketing",
+     "category": "marketing",
+     "path": "skills/product-marketing",
+     "files": 2
+    },
+    {
+     "name": "copywriting",
+     "category": "marketing",
+     "path": "skills/copywriting",
+     "files": 4
+    },
+    {
+     "name": "copy-editing",
+     "category": "marketing",
+     "path": "skills/copy-editing",
+     "files": 4
+    },
+    {
+     "name": "content-strategy",
+     "category": "marketing",
+     "path": "skills/content-strategy",
+     "files": 3
+    },
+    {
+     "name": "social",
+     "category": "marketing",
+     "path": "skills/social",
+     "files": 12
+    },
+    {
+     "name": "emails",
+     "category": "marketing",
+     "path": "skills/emails",
+     "files": 5
+    },
+    {
+     "name": "cold-email",
+     "category": "marketing",
+     "path": "skills/cold-email",
+     "files": 14
+    },
+    {
+     "name": "ads",
+     "category": "marketing",
+     "path": "skills/ads",
+     "files": 18
+    },
+    {
+     "name": "ad-creative",
+     "category": "marketing",
+     "path": "skills/ad-creative",
+     "files": 13
+    },
+    {
+     "name": "seo-audit",
+     "category": "marketing",
+     "path": "skills/seo-audit",
+     "files": 10
+    },
+    {
+     "name": "ai-seo",
+     "category": "marketing",
+     "path": "skills/ai-seo",
+     "files": 19
+    },
+    {
+     "name": "cro",
+     "category": "marketing",
+     "path": "skills/cro",
+     "files": 5
+    },
+    {
+     "name": "launch",
+     "category": "marketing",
+     "path": "skills/launch",
+     "files": 4
+    },
+    {
+     "name": "pricing",
+     "category": "marketing",
+     "path": "skills/pricing",
+     "files": 5
+    },
+    {
+     "name": "marketing-ideas",
+     "category": "marketing",
+     "path": "skills/marketing-ideas",
+     "files": 3
+    },
+    {
+     "name": "marketing-psychology",
+     "category": "marketing",
+     "path": "skills/marketing-psychology",
+     "files": 1
+    },
+    {
+     "name": "ab-testing",
+     "category": "marketing",
+     "path": "skills/ab-testing",
+     "files": 3
+    }
+   ]
+  },
+  "danjdewhurst/story-skills": {
+   "commit": "f2afa9ad560096634831d56f9bedbab21bc65b02",
+   "skills": [
+    {
+     "name": "premise-workshop",
+     "category": "stories",
+     "path": "skills/premise-workshop",
+     "files": 5
+    },
+    {
+     "name": "plot-structure",
+     "category": "stories",
+     "path": "skills/plot-structure",
+     "files": 10
+    },
+    {
+     "name": "character-management",
+     "category": "stories",
+     "path": "skills/character-management",
+     "files": 6
+    },
+    {
+     "name": "worldbuilding",
+     "category": "stories",
+     "path": "skills/worldbuilding",
+     "files": 10
+    },
+    {
+     "name": "scene-craft",
+     "category": "stories",
+     "path": "skills/scene-craft",
+     "files": 9
+    },
+    {
+     "name": "chapter-writing",
+     "category": "stories",
+     "path": "skills/chapter-writing",
+     "files": 5
+    },
+    {
+     "name": "line-editing",
+     "category": "stories",
+     "path": "skills/line-editing",
+     "files": 6
+    },
+    {
+     "name": "revision-continuity",
+     "category": "stories",
+     "path": "skills/revision-continuity",
+     "files": 5
+    },
+    {
+     "name": "verse-craft",
+     "category": "stories",
+     "path": "skills/verse-craft",
+     "files": 4
+    },
+    {
+     "name": "interactive-fiction",
+     "category": "stories",
+     "path": "skills/interactive-fiction",
+     "files": 4
+    },
+    {
+     "name": "story-init",
+     "category": "stories",
+     "path": "skills/story-init",
+     "files": 4
+    },
+    {
+     "name": "story-maintenance",
+     "category": "stories",
+     "path": "skills/story-maintenance",
+     "files": 7
+    },
+    {
+     "name": "publishing",
+     "category": "stories",
+     "path": "skills/publishing",
+     "files": 8
+    }
+   ]
+  },
+  "earthtojake/text-to-cad": {
+   "commit": "411d5af5c48457e369dba503c312a119998e929f",
+   "skills": [
+    {
+     "name": "cad",
+     "category": "making",
+     "path": "skills/cad",
+     "files": 19
+    },
+    {
+     "name": "engineering-drawing",
+     "category": "making",
+     "path": "skills/engineering-drawing",
+     "files": 4
+    }
+   ]
+  },
+  "emaynard/claude-family-history-research-skill": {
+   "commit": "7334d3d400740fda3de1c54c90e186307f8f1176",
+   "skills": [
+    {
+     "name": "family-history-planning",
+     "category": "research",
+     "path": "",
+     "files": 17
+    }
+   ]
+  },
+  "emilkowalski/skills": {
+   "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+   "skills": [
+    {
+     "name": "emil-design-eng",
+     "category": "design",
+     "path": "skills/emil-design-eng",
+     "files": 3
+    },
+    {
+     "name": "apple-design",
+     "category": "design",
+     "path": "skills/apple-design",
+     "files": 1
+    },
+    {
+     "name": "improve-animations",
+     "category": "design",
+     "path": "skills/improve-animations",
+     "files": 9
+    },
+    {
+     "name": "animation-vocabulary",
+     "category": "design",
+     "path": "skills/animation-vocabulary",
+     "files": 1
+    },
+    {
+     "name": "gestures",
+     "category": "design",
+     "path": "skills/gestures",
+     "files": 1
+    },
+    {
+     "name": "mobile-native",
+     "category": "design",
+     "path": "skills/mobile-native",
+     "files": 1
+    },
+    {
+     "name": "break-ui",
+     "category": "design",
+     "path": "skills/break-ui",
+     "files": 2
+    },
+    {
+     "name": "fix-layout-shift",
+     "category": "design",
+     "path": "skills/fix-layout-shift",
+     "files": 2
+    },
+    {
+     "name": "pick-ui-library",
+     "category": "design",
+     "path": "skills/pick-ui-library",
+     "files": 1
+    },
+    {
+     "name": "write-swift",
+     "category": "languages",
+     "path": "skills/write-swift",
+     "files": 1
+    }
+   ]
+  },
+  "gamedev-skills/awesome-gamedev-agent-skills": {
+   "commit": "87a50afff22be42be0deb8f60c85fac1189794e4",
+   "skills": [
+    {
+     "name": "game-jam",
+     "category": "games",
+     "path": "skills/workflows/game-jam",
+     "files": 1
+    },
+    {
+     "name": "game-ai",
+     "category": "games",
+     "path": "skills/disciplines/game-ai",
+     "files": 3
+    },
+    {
+     "name": "procedural-gen",
+     "category": "games",
+     "path": "skills/disciplines/procedural-gen",
+     "files": 3
+    },
+    {
+     "name": "save-systems",
+     "category": "games",
+     "path": "skills/disciplines/save-systems",
+     "files": 4
+    },
+    {
+     "name": "dialogue-systems",
+     "category": "games",
+     "path": "skills/disciplines/dialogue-systems",
+     "files": 3
+    },
+    {
+     "name": "physics-tuning",
+     "category": "games",
+     "path": "skills/disciplines/physics-tuning",
+     "files": 2
+    },
+    {
+     "name": "godot-gdscript",
+     "category": "games",
+     "path": "skills/godot/godot-gdscript",
+     "files": 3
+    },
+    {
+     "name": "godot-nodes-scenes",
+     "category": "games",
+     "path": "skills/godot/godot-nodes-scenes",
+     "files": 3
+    },
+    {
+     "name": "godot-3d-essentials",
+     "category": "games",
+     "path": "skills/godot/godot-3d-essentials",
+     "files": 3
+    },
+    {
+     "name": "unity-csharp-scripting",
+     "category": "games",
+     "path": "skills/unity/unity-csharp-scripting",
+     "files": 5
+    },
+    {
+     "name": "unity-physics",
+     "category": "games",
+     "path": "skills/unity/unity-physics",
+     "files": 3
+    },
+    {
+     "name": "unreal-blueprints",
+     "category": "games",
+     "path": "skills/unreal/unreal-blueprints",
+     "files": 2
+    },
+    {
+     "name": "unreal-cpp-gameplay",
+     "category": "games",
+     "path": "skills/unreal/unreal-cpp-gameplay",
+     "files": 2
+    },
+    {
+     "name": "roblox-luau",
+     "category": "games",
+     "path": "skills/other-engines/roblox-luau",
+     "files": 2
+    },
+    {
+     "name": "roblox-studio-workflow",
+     "category": "games",
+     "path": "skills/other-engines/roblox-studio-workflow",
+     "files": 4
+    },
+    {
+     "name": "phaser-core",
+     "category": "games",
+     "path": "skills/web-engines/phaser-core",
+     "files": 2
+    },
+    {
+     "name": "pygame-core",
+     "category": "games",
+     "path": "skills/other-engines/pygame-core",
+     "files": 2
+    },
+    {
+     "name": "steam-publish",
+     "category": "games",
+     "path": "skills/workflows/steam-publish",
+     "files": 3
+    },
+    {
+     "name": "itch-publish",
+     "category": "games",
+     "path": "skills/workflows/itch-publish",
+     "files": 2
+    }
+   ]
+  },
+  "github/awesome-copilot": {
+   "commit": "ea868734db309b254d2aad21a2e6bc04b71f2304",
+   "skills": [
+    {
+     "name": "doublecheck",
+     "category": "research",
+     "path": "skills/doublecheck",
+     "files": 2
+    },
+    {
+     "name": "exam-ready",
+     "category": "learning",
+     "path": "skills/exam-ready",
+     "files": 1
+    },
+    {
+     "name": "excalidraw-diagram-generator",
+     "category": "visuals",
+     "path": "skills/excalidraw-diagram-generator",
+     "files": 15
+    },
+    {
+     "name": "image-magick",
+     "category": "visuals",
+     "path": "skills/image-manipulation-image-magick",
+     "files": 1
+    },
+    {
+     "name": "batch-files",
+     "category": "languages",
+     "path": "skills/batch-files",
+     "files": 10
+    },
+    {
+     "name": "sql-optimization",
+     "category": "languages",
+     "path": "skills/sql-optimization",
+     "files": 1
+    },
+    {
+     "name": "3d-printing",
+     "category": "making",
+     "path": "skills/3d-printing",
+     "files": 25
+    },
+    {
+     "name": "freecad-scripts",
+     "category": "making",
+     "path": "skills/freecad-scripts",
+     "files": 6
+    }
+   ]
+  },
+  "homeassistant-ai/skills": {
+   "commit": "50a5a0aaf387febdba5dd00fc30180d9cc66e1bc",
+   "skills": [
+    {
+     "name": "home-assistant-best-practices",
+     "category": "making",
+     "path": "skills/home-assistant-best-practices",
+     "files": 17
+    }
+   ]
+  },
+  "HYPERPASTA/game-craft-skills": {
+   "commit": "5807914ff69c77999a94dc4d928ab428b6c8a5d6",
+   "skills": [
+    {
+     "name": "game-assets",
+     "category": "games",
+     "path": "plugins/gamebuild/skills/game-assets",
+     "files": 2
+    },
+    {
+     "name": "game-audio",
+     "category": "games",
+     "path": "plugins/gamebuild/skills/game-audio",
+     "files": 1
+    },
+    {
+     "name": "game-engine",
+     "category": "games",
+     "path": "plugins/gamebuild/skills/game-engine",
+     "files": 5
+    },
+    {
+     "name": "game-netcode",
+     "category": "games",
+     "path": "plugins/gamebuild/skills/game-netcode",
+     "files": 1
+    },
+    {
+     "name": "game-balance",
+     "category": "games",
+     "path": "plugins/gamedesign/skills/game-balance",
+     "files": 2
+    },
+    {
+     "name": "game-concept",
+     "category": "games",
+     "path": "plugins/gamedesign/skills/game-concept",
+     "files": 1
+    },
+    {
+     "name": "game-feel",
+     "category": "games",
+     "path": "plugins/gamedesign/skills/game-feel",
+     "files": 1
+    },
+    {
+     "name": "game-ui",
+     "category": "games",
+     "path": "plugins/gamedesign/skills/game-ui",
+     "files": 1
+    },
+    {
+     "name": "level-design",
+     "category": "games",
+     "path": "plugins/gamedesign/skills/level-design",
+     "files": 1
+    },
+    {
+     "name": "playtest",
+     "category": "games",
+     "path": "plugins/gamedesign/skills/playtest",
+     "files": 1
+    },
+    {
+     "name": "frame-perf",
+     "category": "games",
+     "path": "plugins/render/skills/frame-perf",
+     "files": 2
+    },
+    {
+     "name": "gpu-api",
+     "category": "games",
+     "path": "plugins/render/skills/gpu-api",
+     "files": 3
+    },
+    {
+     "name": "lighting-look",
+     "category": "games",
+     "path": "plugins/render/skills/lighting-look",
+     "files": 2
+    },
+    {
+     "name": "make-it-real",
+     "category": "games",
+     "path": "plugins/render/skills/make-it-real",
+     "files": 4
+    },
+    {
+     "name": "render-debug",
+     "category": "games",
+     "path": "plugins/render/skills/render-debug",
+     "files": 1
+    },
+    {
+     "name": "shader-write",
+     "category": "games",
+     "path": "plugins/render/skills/shader-write",
+     "files": 2
+    },
+    {
+     "name": "temporal-upscale",
+     "category": "games",
+     "path": "plugins/render/skills/temporal-upscale",
+     "files": 1
+    }
+   ]
+  },
+  "jahrome907/minecraft-agent-skills": {
+   "commit": "24db50c199f6fb88c538c5685c514d5925ab3d13",
+   "skills": [
+    {
+     "name": "minecraft-modding",
+     "category": "games",
+     "path": "plugins/minecraft-codex-skills/skills/minecraft-modding",
+     "files": 6
+    },
+    {
+     "name": "minecraft-datapack",
+     "category": "games",
+     "path": "plugins/minecraft-codex-skills/skills/minecraft-datapack",
+     "files": 4
+    },
+    {
+     "name": "minecraft-resource-pack",
+     "category": "games",
+     "path": "plugins/minecraft-codex-skills/skills/minecraft-resource-pack",
+     "files": 4
+    },
+    {
+     "name": "minecraft-world-generation",
+     "category": "games",
+     "path": "plugins/minecraft-codex-skills/skills/minecraft-world-generation",
+     "files": 4
+    },
+    {
+     "name": "minecraft-plugin-dev",
+     "category": "games",
+     "path": "plugins/minecraft-codex-skills/skills/minecraft-plugin-dev",
+     "files": 6
+    },
+    {
+     "name": "minecraft-server-admin",
+     "category": "games",
+     "path": "plugins/minecraft-codex-skills/skills/minecraft-server-admin",
+     "files": 2
+    }
+   ]
+  },
+  "janestreet/agent_skills": {
+   "commit": "45a7e47ad18b692e0df94df5619bc38b482f3d51",
+   "skills": [
+    {
+     "name": "socratic-tutor",
+     "category": "learning",
+     "path": "socratic-tutor",
+     "files": 1
+    }
+   ]
+  },
+  "jeffallan/claude-skills": {
+   "commit": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+   "skills": [
+    {
+     "name": "python-pro",
+     "category": "languages",
+     "path": "plugin/skills/python-pro",
+     "files": 6
+    },
+    {
+     "name": "fastapi-expert",
+     "category": "languages",
+     "path": "plugin/skills/fastapi-expert",
+     "files": 7
+    },
+    {
+     "name": "django-expert",
+     "category": "languages",
+     "path": "plugin/skills/django-expert",
+     "files": 6
+    },
+    {
+     "name": "javascript-pro",
+     "category": "languages",
+     "path": "plugin/skills/javascript-pro",
+     "files": 6
+    },
+    {
+     "name": "typescript-pro",
+     "category": "languages",
+     "path": "plugin/skills/typescript-pro",
+     "files": 6
+    },
+    {
+     "name": "nextjs-developer",
+     "category": "languages",
+     "path": "plugin/skills/nextjs-developer",
+     "files": 6
+    },
+    {
+     "name": "vue-expert",
+     "category": "languages",
+     "path": "plugin/skills/vue-expert",
+     "files": 8
+    },
+    {
+     "name": "rust-engineer",
+     "category": "languages",
+     "path": "plugin/skills/rust-engineer",
+     "files": 6
+    },
+    {
+     "name": "golang-pro",
+     "category": "languages",
+     "path": "plugin/skills/golang-pro",
+     "files": 6
+    },
+    {
+     "name": "cpp-pro",
+     "category": "languages",
+     "path": "plugin/skills/cpp-pro",
+     "files": 6
+    },
+    {
+     "name": "csharp-developer",
+     "category": "languages",
+     "path": "plugin/skills/csharp-developer",
+     "files": 6
+    },
+    {
+     "name": "java-architect",
+     "category": "languages",
+     "path": "plugin/skills/java-architect",
+     "files": 6
+    },
+    {
+     "name": "kotlin-specialist",
+     "category": "languages",
+     "path": "plugin/skills/kotlin-specialist",
+     "files": 6
+    },
+    {
+     "name": "flutter-expert",
+     "category": "languages",
+     "path": "plugin/skills/flutter-expert",
+     "files": 7
+    },
+    {
+     "name": "php-pro",
+     "category": "languages",
+     "path": "plugin/skills/php-pro",
+     "files": 6
+    },
+    {
+     "name": "embedded-systems",
+     "category": "languages",
+     "path": "plugin/skills/embedded-systems",
+     "files": 6
+    }
+   ]
+  },
+  "juliusbrussee/caveman": {
+   "commit": "95227c7c981aa64e97c2398cb3d704e2612fe4b7",
+   "skills": [
+    {
+     "name": "caveman",
+     "category": "ai",
+     "path": "skills/caveman",
+     "files": 2
+    }
+   ]
+  },
+  "K-Dense-AI/scientific-agent-skills": {
+   "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+   "skills": [
+    {
+     "name": "literature-review",
+     "category": "research",
+     "path": "skills/literature-review",
+     "files": 12
+    },
+    {
+     "name": "scientific-critical-thinking",
+     "category": "research",
+     "path": "skills/scientific-critical-thinking",
+     "files": 9
+    },
+    {
+     "name": "peer-review",
+     "category": "research",
+     "path": "skills/peer-review",
+     "files": 24
+    },
+    {
+     "name": "scientific-writing",
+     "category": "research",
+     "path": "skills/scientific-writing",
+     "files": 31
+    },
+    {
+     "name": "citation-management",
+     "category": "research",
+     "path": "skills/citation-management",
+     "files": 22
+    },
+    {
+     "name": "experimental-design",
+     "category": "research",
+     "path": "skills/experimental-design",
+     "files": 7
+    },
+    {
+     "name": "hypothesis-generation",
+     "category": "research",
+     "path": "skills/hypothesis-generation",
+     "files": 27
+    },
+    {
+     "name": "markitdown",
+     "category": "documents",
+     "path": "skills/markitdown",
+     "files": 11
+    },
+    {
+     "name": "scikit-learn",
+     "category": "data",
+     "path": "skills/scikit-learn",
+     "files": 11
+    },
+    {
+     "name": "matplotlib",
+     "category": "data",
+     "path": "skills/matplotlib",
+     "files": 7
+    },
+    {
+     "name": "polars",
+     "category": "data",
+     "path": "skills/polars",
+     "files": 8
+    }
+   ]
+  },
+  "kajisho5/ffmpeg-skill": {
+   "commit": "7e14f322ed0a9a42a2dbee53eb53cc3bd3cc025c",
+   "skills": [
+    {
+     "name": "ffmpeg-skill",
+     "category": "visuals",
+     "path": "skills/ffmpeg-skill",
+     "files": 1
+    }
+   ]
+  },
+  "kepano/obsidian-skills": {
+   "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+   "skills": [
+    {
+     "name": "defuddle",
+     "category": "web",
+     "path": "plugins/obsidian/skills/defuddle",
+     "files": 1
+    },
+    {
+     "name": "obsidian-markdown",
+     "category": "notes",
+     "path": "plugins/obsidian/skills/obsidian-markdown",
+     "files": 4
+    },
+    {
+     "name": "obsidian-bases",
+     "category": "notes",
+     "path": "plugins/obsidian/skills/obsidian-bases",
+     "files": 2
+    },
+    {
+     "name": "obsidian-cli",
+     "category": "notes",
+     "path": "plugins/obsidian/skills/obsidian-cli",
+     "files": 1
+    },
+    {
+     "name": "json-canvas",
+     "category": "notes",
+     "path": "plugins/obsidian/skills/json-canvas",
+     "files": 2
+    }
+   ]
+  },
+  "lyndonkl/claude": {
+   "commit": "28b4be39f437cb618fe57869c6da56cf9f711821",
+   "skills": [
+    {
+     "name": "brainstorm-diverge-converge",
+     "category": "thinking",
+     "path": "skills/brainstorm-diverge-converge",
+     "files": 4
+    },
+    {
+     "name": "decision-matrix",
+     "category": "thinking",
+     "path": "skills/decision-matrix",
+     "files": 4
+    },
+    {
+     "name": "estimation-fermi",
+     "category": "thinking",
+     "path": "skills/estimation-fermi",
+     "files": 4
+    },
+    {
+     "name": "scout-mindset-bias-check",
+     "category": "thinking",
+     "path": "skills/scout-mindset-bias-check",
+     "files": 4
+    },
+    {
+     "name": "postmortem",
+     "category": "thinking",
+     "path": "skills/postmortem",
+     "files": 4
+    },
+    {
+     "name": "memory-retrieval-learning",
+     "category": "learning",
+     "path": "skills/memory-retrieval-learning",
+     "files": 4
+    },
+    {
+     "name": "markdown-to-pdf",
+     "category": "documents",
+     "path": "skills/markdown-to-pdf",
+     "files": 1
+    },
+    {
+     "name": "d3-visualization",
+     "category": "data",
+     "path": "skills/d3-visualization",
+     "files": 10
+    },
+    {
+     "name": "chef-assistant",
+     "category": "life",
+     "path": "skills/chef-assistant",
+     "files": 4
+    }
+   ]
+  },
+  "magnus919/agent-skills": {
+   "commit": "48af2a57c96f957a734554f415bf9002184a796a",
+   "skills": [
+    {
+     "name": "research-methodology",
+     "category": "research",
+     "path": "research-methodology",
+     "files": 15
+    },
+    {
+     "name": "teach-me",
+     "category": "learning",
+     "path": "teach-me",
+     "files": 6
+    },
+    {
+     "name": "writers-helper",
+     "category": "writing",
+     "path": "writers-helper",
+     "files": 30
+    },
+    {
+     "name": "copy-editor",
+     "category": "writing",
+     "path": "copy-editor",
+     "files": 11
+    },
+    {
+     "name": "data-cleaning",
+     "category": "data",
+     "path": "data-cleaning",
+     "files": 24
+    },
+    {
+     "name": "brand-designer",
+     "category": "design",
+     "path": "brand-designer",
+     "files": 21
+    },
+    {
+     "name": "color-management",
+     "category": "visuals",
+     "path": "color-management",
+     "files": 20
+    },
+    {
+     "name": "infographic",
+     "category": "visuals",
+     "path": "infographic",
+     "files": 11
+    },
+    {
+     "name": "youtube-thumbnail",
+     "category": "visuals",
+     "path": "youtube-thumbnail",
+     "files": 10
+    },
+    {
+     "name": "electronics",
+     "category": "making",
+     "path": "electronics",
+     "files": 20
+    },
+    {
+     "name": "esp32-development",
+     "category": "making",
+     "path": "esp32-development",
+     "files": 23
+    },
+    {
+     "name": "financial-modeling",
+     "category": "business",
+     "path": "financial-modeling",
+     "files": 16
+    },
+    {
+     "name": "meetings",
+     "category": "business",
+     "path": "meetings",
+     "files": 12
+    },
+    {
+     "name": "job-interview-coaching",
+     "category": "career",
+     "path": "job-interview-coaching",
+     "files": 44
+    },
+    {
+     "name": "travel-guide",
+     "category": "life",
+     "path": "travel-guide",
+     "files": 14
+    },
+    {
+     "name": "houseplants",
+     "category": "life",
+     "path": "houseplants",
+     "files": 26
+    },
+    {
+     "name": "life-coach",
+     "category": "life",
+     "path": "life-coach",
+     "files": 22
+    },
+    {
+     "name": "daily-life-discovery",
+     "category": "life",
+     "path": "daily-life-discovery",
+     "files": 4
+    },
+    {
+     "name": "genius-life",
+     "category": "life",
+     "path": "genius-life",
+     "files": 14
+    }
+   ]
+  },
+  "mattpocock/skills": {
+   "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
+   "skills": [
+    {
+     "name": "grilling",
+     "category": "thinking",
+     "path": "skills/productivity/grilling",
+     "files": 2
+    },
+    {
+     "name": "to-questionnaire",
+     "category": "thinking",
+     "path": "skills/productivity/to-questionnaire",
+     "files": 2
+    },
+    {
+     "name": "prototype",
+     "category": "coding",
+     "path": "skills/engineering/prototype",
+     "files": 4
+    },
+    {
+     "name": "diagnosing-bugs",
+     "category": "coding",
+     "path": "skills/engineering/diagnosing-bugs",
+     "files": 3
+    },
+    {
+     "name": "code-review",
+     "category": "coding",
+     "path": "skills/engineering/code-review",
+     "files": 2
+    },
+    {
+     "name": "codebase-design",
+     "category": "coding",
+     "path": "skills/engineering/codebase-design",
+     "files": 4
+    },
+    {
+     "name": "improve-codebase-architecture",
+     "category": "coding",
+     "path": "skills/engineering/improve-codebase-architecture",
+     "files": 3
+    },
+    {
+     "name": "handoff",
+     "category": "coding",
+     "path": "skills/productivity/handoff",
+     "files": 2
+    },
+    {
+     "name": "writing-for-agents",
+     "category": "ai",
+     "path": "skills/productivity/writing-for-agents",
+     "files": 3
+    }
+   ]
+  },
+  "microsoft/playwright-cli": {
+   "commit": "030f1f2d2e9462631507ec8a4957d79d5f9ae5c5",
+   "skills": [
+    {
+     "name": "playwright-cli",
+     "category": "web",
+     "path": "skills/playwright-cli",
+     "files": 11
+    }
+   ]
+  },
+  "mitsuhiko/agent-stuff": {
+   "commit": "0865c849befd2021490679f96a8dee58c84ac857",
+   "skills": [
+    {
+     "name": "openscad",
+     "category": "making",
+     "path": "skills/openscad",
+     "files": 10
+    }
+   ]
+  },
+  "obra/superpowers": {
+   "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+   "skills": [
+    {
+     "name": "brainstorming",
+     "category": "coding",
+     "path": "skills/brainstorming",
+     "files": 8
+    },
+    {
+     "name": "writing-plans",
+     "category": "coding",
+     "path": "skills/writing-plans",
+     "files": 1
+    },
+    {
+     "name": "executing-plans",
+     "category": "coding",
+     "path": "skills/executing-plans",
+     "files": 3
+    },
+    {
+     "name": "systematic-debugging",
+     "category": "coding",
+     "path": "skills/systematic-debugging",
+     "files": 6
+    },
+    {
+     "name": "test-driven-development",
+     "category": "coding",
+     "path": "skills/test-driven-development",
+     "files": 2
+    },
+    {
+     "name": "verification-before-completion",
+     "category": "coding",
+     "path": "skills/verification-before-completion",
+     "files": 1
+    },
+    {
+     "name": "receiving-code-review",
+     "category": "coding",
+     "path": "skills/receiving-code-review",
+     "files": 1
+    },
+    {
+     "name": "using-git-worktrees",
+     "category": "coding",
+     "path": "skills/using-git-worktrees",
+     "files": 1
+    },
+    {
+     "name": "finishing-a-development-branch",
+     "category": "coding",
+     "path": "skills/finishing-a-development-branch",
+     "files": 1
+    },
+    {
+     "name": "dispatching-parallel-agents",
+     "category": "coding",
+     "path": "skills/dispatching-parallel-agents",
+     "files": 1
+    }
+   ]
+  },
+  "own": {
+   "commit": "",
+   "skills": [
+    {
+     "name": "translate",
+     "category": "writing",
+     "path": "translate",
+     "files": 1
+    },
+    {
+     "name": "video-script",
+     "category": "stories",
+     "path": "video-script",
+     "files": 1
+    },
+    {
+     "name": "file-organizer",
+     "category": "documents",
+     "path": "file-organizer",
+     "files": 1
+    },
+    {
+     "name": "personal-budget",
+     "category": "life",
+     "path": "personal-budget",
+     "files": 1
+    },
+    {
+     "name": "meal-plan",
+     "category": "life",
+     "path": "meal-plan",
+     "files": 1
+    },
+    {
+     "name": "workout-plan",
+     "category": "life",
+     "path": "workout-plan",
+     "files": 1
+    },
+    {
+     "name": "buying-guide",
+     "category": "life",
+     "path": "buying-guide",
+     "files": 1
+    },
+    {
+     "name": "scam-check",
+     "category": "life",
+     "path": "scam-check",
+     "files": 1
+    },
+    {
+     "name": "home-repair",
+     "category": "life",
+     "path": "home-repair",
+     "files": 1
+    },
+    {
+     "name": "windows-pc-help",
+     "category": "life",
+     "path": "windows-pc-help",
+     "files": 1
+    }
+   ]
+  },
+  "p-severin/skills": {
+   "commit": "6860c234e24c8529335239c2576e1862c8de2b98",
+   "skills": [
+    {
+     "name": "create-flashcards",
+     "category": "learning",
+     "path": "skills/learning/create-flashcards",
+     "files": 7
+    },
+    {
+     "name": "explain",
+     "category": "learning",
+     "path": "skills/learning/explain",
+     "files": 8
+    }
+   ]
+  },
+  "paramchoudhary/resumeskills": {
+   "commit": "74ae19e7c62b0516d1c298328e5544976c12da5d",
+   "skills": [
+    {
+     "name": "resume-tailor",
+     "category": "career",
+     "path": "skills/resume-tailor",
+     "files": 1
+    },
+    {
+     "name": "resume-ats-optimizer",
+     "category": "career",
+     "path": "skills/resume-ats-optimizer",
+     "files": 1
+    },
+    {
+     "name": "resume-bullet-writer",
+     "category": "career",
+     "path": "skills/resume-bullet-writer",
+     "files": 1
+    },
+    {
+     "name": "cover-letter-generator",
+     "category": "career",
+     "path": "skills/cover-letter-generator",
+     "files": 1
+    },
+    {
+     "name": "linkedin-profile-optimizer",
+     "category": "career",
+     "path": "skills/linkedin-profile-optimizer",
+     "files": 1
+    },
+    {
+     "name": "job-description-analyzer",
+     "category": "career",
+     "path": "skills/job-description-analyzer",
+     "files": 1
+    },
+    {
+     "name": "salary-negotiation-prep",
+     "category": "career",
+     "path": "skills/salary-negotiation-prep",
+     "files": 1
+    },
+    {
+     "name": "offer-comparison-analyzer",
+     "category": "career",
+     "path": "skills/offer-comparison-analyzer",
+     "files": 1
+    },
+    {
+     "name": "academic-cv-builder",
+     "category": "career",
+     "path": "skills/academic-cv-builder",
+     "files": 1
+    }
+   ]
+  },
+  "phuryn/pm-skills": {
+   "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "skills": [
+    {
+     "name": "summarize-meeting",
+     "category": "writing",
+     "path": "pm-execution/skills/summarize-meeting",
+     "files": 1
+    },
+    {
+     "name": "lean-canvas",
+     "category": "business",
+     "path": "pm-product-strategy/skills/lean-canvas",
+     "files": 1
+    },
+    {
+     "name": "market-sizing",
+     "category": "business",
+     "path": "pm-market-research/skills/market-sizing",
+     "files": 1
+    },
+    {
+     "name": "competitor-analysis",
+     "category": "business",
+     "path": "pm-market-research/skills/competitor-analysis",
+     "files": 1
+    },
+    {
+     "name": "create-prd",
+     "category": "business",
+     "path": "pm-execution/skills/create-prd",
+     "files": 1
+    },
+    {
+     "name": "user-stories",
+     "category": "business",
+     "path": "pm-execution/skills/user-stories",
+     "files": 1
+    },
+    {
+     "name": "prioritization-frameworks",
+     "category": "business",
+     "path": "pm-execution/skills/prioritization-frameworks",
+     "files": 1
+    },
+    {
+     "name": "swot-analysis",
+     "category": "business",
+     "path": "pm-product-strategy/skills/swot-analysis",
+     "files": 1
+    }
+   ]
+  },
+  "refoundai/lenny-skills": {
+   "commit": "13598cc54e09399bc1bc1398b0fca284110efb2f",
+   "skills": [
+    {
+     "name": "public-speaking",
+     "category": "writing",
+     "path": "skills/public-speaking",
+     "files": 3
+    },
+    {
+     "name": "written-communication",
+     "category": "writing",
+     "path": "skills/written-communication",
+     "files": 3
+    },
+    {
+     "name": "evaluating-startup-ideas",
+     "category": "business",
+     "path": "skills/evaluating-startup-ideas",
+     "files": 3
+    },
+    {
+     "name": "goal-setting-okrs",
+     "category": "business",
+     "path": "skills/goal-setting-okrs",
+     "files": 3
+    },
+    {
+     "name": "managing-up",
+     "category": "business",
+     "path": "skills/managing-up",
+     "files": 3
+    },
+    {
+     "name": "fundraising",
+     "category": "business",
+     "path": "skills/fundraising",
+     "files": 3
+    }
+   ]
+  },
+  "roble3/cc-blender-skill": {
+   "commit": "a2634b588e80265e796aa53f8ab178d75105c2af",
+   "skills": [
+    {
+     "name": "text-to-blender",
+     "category": "making",
+     "path": "plugin/skills/text-to-blender",
+     "files": 45
+    },
+    {
+     "name": "blender-modeling",
+     "category": "making",
+     "path": "plugin/skills/blender-modeling",
+     "files": 2
+    },
+    {
+     "name": "blender-materials",
+     "category": "making",
+     "path": "plugin/skills/blender-materials",
+     "files": 2
+    },
+    {
+     "name": "blender-lighting",
+     "category": "making",
+     "path": "plugin/skills/blender-lighting",
+     "files": 2
+    },
+    {
+     "name": "blender-animation",
+     "category": "making",
+     "path": "plugin/skills/blender-animation",
+     "files": 2
+    },
+    {
+     "name": "blender-rendering",
+     "category": "making",
+     "path": "plugin/skills/blender-rendering",
+     "files": 2
+    }
+   ]
+  },
+  "samber/cc-skills": {
+   "commit": "e5d716ee487337a59875121469094e8fa0e84fbe",
+   "skills": [
+    {
+     "name": "deep-research",
+     "category": "research",
+     "path": "skills/deep-research",
+     "files": 17
+    },
+    {
+     "name": "technical-article-writer",
+     "category": "writing",
+     "path": "skills/technical-article-writer",
+     "files": 3
+    },
+    {
+     "name": "press-release-writer",
+     "category": "writing",
+     "path": "skills/press-release-writer",
+     "files": 7
+    },
+    {
+     "name": "linkedin-ghostwriting",
+     "category": "writing",
+     "path": "skills/linkedin-ghostwriting",
+     "files": 3
+    },
+    {
+     "name": "influence-and-negotiation",
+     "category": "writing",
+     "path": "skills/influence-and-negotiation",
+     "files": 12
+    },
+    {
+     "name": "chrome-extension",
+     "category": "languages",
+     "path": "skills/chrome-extension",
+     "files": 14
+    }
+   ]
+  },
+  "smerchek/claude-epub-skill": {
+   "commit": "7c0723087b9f6ec2352b42b73f61d224b542e059",
+   "skills": [
+    {
+     "name": "markdown-to-epub-converter",
+     "category": "documents",
+     "path": "markdown-to-epub",
+     "files": 5
+    }
+   ]
+  },
+  "softaworks/agent-toolkit": {
+   "commit": "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "skills": [
+    {
+     "name": "ship-learn-next",
+     "category": "learning",
+     "path": "skills/ship-learn-next",
+     "files": 2
+    },
+    {
+     "name": "writing-clearly-and-concisely",
+     "category": "writing",
+     "path": "skills/writing-clearly-and-concisely",
+     "files": 8
+    },
+    {
+     "name": "professional-communication",
+     "category": "writing",
+     "path": "skills/professional-communication",
+     "files": 6
+    },
+    {
+     "name": "difficult-workplace-conversations",
+     "category": "writing",
+     "path": "skills/difficult-workplace-conversations",
+     "files": 6
+    },
+    {
+     "name": "feedback-mastery",
+     "category": "writing",
+     "path": "skills/feedback-mastery",
+     "files": 5
+    },
+    {
+     "name": "mermaid-diagrams",
+     "category": "visuals",
+     "path": "skills/mermaid-diagrams",
+     "files": 9
+    },
+    {
+     "name": "reducing-entropy",
+     "category": "coding",
+     "path": "skills/reducing-entropy",
+     "files": 7
+    },
+    {
+     "name": "crafting-effective-readmes",
+     "category": "coding",
+     "path": "skills/crafting-effective-readmes",
+     "files": 14
+    },
+    {
+     "name": "commit-work",
+     "category": "coding",
+     "path": "skills/commit-work",
+     "files": 3
+    },
+    {
+     "name": "database-schema-designer",
+     "category": "languages",
+     "path": "skills/database-schema-designer",
+     "files": 4
+    },
+    {
+     "name": "domain-name-brainstormer",
+     "category": "marketing",
+     "path": "skills/domain-name-brainstormer",
+     "files": 2
+    }
+   ]
+  },
+  "supabase/agent-skills": {
+   "commit": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+   "skills": [
+    {
+     "name": "postgres-best-practices",
+     "category": "languages",
+     "path": "skills/supabase-postgres-best-practices",
+     "files": 36
+    }
+   ]
+  },
+  "tjboudreaux/cc-thinking-skills": {
+   "commit": "7b8fece345dfaa11773be7152ccd194589cb5437",
+   "skills": [
+    {
+     "name": "thinking-first-principles",
+     "category": "thinking",
+     "path": "skills/thinking-first-principles",
+     "files": 1
+    },
+    {
+     "name": "thinking-five-whys-plus",
+     "category": "thinking",
+     "path": "skills/thinking-five-whys-plus",
+     "files": 1
+    },
+    {
+     "name": "thinking-pre-mortem",
+     "category": "thinking",
+     "path": "skills/thinking-pre-mortem",
+     "files": 1
+    },
+    {
+     "name": "thinking-second-order",
+     "category": "thinking",
+     "path": "skills/thinking-second-order",
+     "files": 1
+    },
+    {
+     "name": "thinking-reversibility",
+     "category": "thinking",
+     "path": "skills/thinking-reversibility",
+     "files": 1
+    },
+    {
+     "name": "thinking-systems",
+     "category": "thinking",
+     "path": "skills/thinking-systems",
+     "files": 1
+    },
+    {
+     "name": "thinking-steel-manning",
+     "category": "thinking",
+     "path": "skills/thinking-steel-manning",
+     "files": 1
+    }
+   ]
+  },
+  "trailofbits/skills": {
+   "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+   "skills": [
+    {
+     "name": "modern-python",
+     "category": "languages",
+     "path": "plugins/modern-python/skills/modern-python",
+     "files": 14
+    },
+    {
+     "name": "supply-chain-risk-auditor",
+     "category": "security",
+     "path": "plugins/supply-chain-risk-auditor/skills/supply-chain-risk-auditor",
+     "files": 13
+    },
+    {
+     "name": "property-based-testing",
+     "category": "security",
+     "path": "plugins/property-based-testing/skills/property-based-testing",
+     "files": 9
+    },
+    {
+     "name": "differential-review",
+     "category": "security",
+     "path": "plugins/differential-review/skills/differential-review",
+     "files": 7
+    }
+   ]
+  },
+  "vercel-labs/agent-skills": {
+   "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+   "skills": [
+    {
+     "name": "react-best-practices",
+     "category": "languages",
+     "path": "skills/react-best-practices",
+     "files": 76
+    },
+    {
+     "name": "react-composition",
+     "category": "languages",
+     "path": "skills/composition-patterns",
+     "files": 14
+    },
+    {
+     "name": "react-native",
+     "category": "languages",
+     "path": "skills/react-native-skills",
+     "files": 42
+    }
+   ]
+  },
+  "vercel-labs/skills": {
+   "commit": "d39719a60cc463f507bec94c362b15b2bdd08a4e",
+   "skills": [
+    {
+     "name": "find-skills",
+     "category": "ai",
+     "path": "skills/find-skills",
+     "files": 1
+    }
+   ]
+  },
+  "wondelai/skills": {
+   "commit": "5702729f134fbaeb290d59ef438f561826affcb1",
+   "skills": [
+    {
+     "name": "refactoring-ui",
+     "category": "design",
+     "path": "refactoring-ui",
+     "files": 6
+    },
+    {
+     "name": "ux-heuristics",
+     "category": "design",
+     "path": "ux-heuristics",
+     "files": 8
+    },
+    {
+     "name": "web-typography",
+     "category": "design",
+     "path": "web-typography",
+     "files": 6
+    },
+    {
+     "name": "mom-test",
+     "category": "business",
+     "path": "mom-test",
+     "files": 7
+    },
+    {
+     "name": "hundred-million-offers",
+     "category": "business",
+     "path": "hundred-million-offers",
+     "files": 11
+    }
+   ]
+  },
+  "wshobson/agents": {
+   "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+   "skills": [
+    {
+     "name": "data-storytelling",
+     "category": "data",
+     "path": "plugins/business-analytics/skills/data-storytelling",
+     "files": 2
+    },
+    {
+     "name": "python-testing-patterns",
+     "category": "languages",
+     "path": "plugins/python-development/skills/python-testing-patterns",
+     "files": 3
+    },
+    {
+     "name": "typescript-advanced-types",
+     "category": "languages",
+     "path": "plugins/javascript-typescript/skills/typescript-advanced-types",
+     "files": 2
+    },
+    {
+     "name": "bash-defensive-patterns",
+     "category": "languages",
+     "path": "plugins/shell-scripting/skills/bash-defensive-patterns",
+     "files": 2
+    },
+    {
+     "name": "prompt-engineering-patterns",
+     "category": "ai",
+     "path": "plugins/llm-application-dev/skills/prompt-engineering-patterns",
+     "files": 10
+    }
+   ]
+  }
+ }
+}

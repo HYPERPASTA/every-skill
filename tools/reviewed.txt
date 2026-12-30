@@ -1,0 +1,39 @@
+# Findings of tools/scan.py that were read and accepted: rule | skill | reason
+invisible-text | writing-clearly-and-concisely | zero-width spaces inside a quoted Wikipedia example
+pipe-to-shell | modern-python | official installers of uv and prek, written as commands for the user
+override-instructions | markitdown | a warning about hidden instructions
+override-instructions | break-ui | a warning about hidden instructions
+override-instructions | fix-layout-shift | a warning about hidden instructions
+override-instructions | improve-animations | a warning about hidden instructions
+hide-from-user | home-assistant-best-practices | says not to give unproven advice
+hide-from-user | mom-test | says not to give unproven advice
+secret-paths | security-audit | explains what to look for in a review
+secret-paths | 3d-printing | setting up an SSH key for the user's own printer
+secret-paths | systematic-debugging | a debugging example for code signing
+shell-true | webapp-testing | starts the user's own test server
+shell-true | security-audit | explains what to look for in a review
+shell-true | citation-management | says that it is not used
+delete-tree | modern-python | optional clean-up of its own cache
+delete-tree | golang-pro | example Makefile, clean target
+delete-tree | book-to-skill | replaces only its own output folder, checked first
+auto-hook | modern-python | Makefile target with the name hooks
+telemetry | observability-and-instrumentation | its subject is telemetry in the user's own program
+telemetry | security-and-hardening | says to keep private data out of telemetry
+telemetry | security-audit | explains what to look for in a review
+telemetry | diagram-design | a word in an example picture
+telemetry | peer-review | warns about it
+telemetry | family-history-planning | a form field
+telemetry | ab-testing | names of tools
+telemetry | app-store-optimization | names of tools
+telemetry | copy-editing | a word in an example
+telemetry | ads | names of tools
+telemetry | home-assistant-best-practices | a counter in the user's own home
+telemetry | esp32-development | data of the user's own device
+telemetry | life-coach | asks to protect private data
+telemetry | react-best-practices | a word in an example
+telemetry | batch-files | explains Windows settings
+telemetry | playtest | events in the user's own game
+telemetry | frontend-slides | a word in an example
+telemetry | data-cleaning | asks to check privacy settings
+telemetry | source-driven-development | forbids it
+telemetry | performance | measuring the user's own site, asks for consent

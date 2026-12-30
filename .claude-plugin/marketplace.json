@@ -1,0 +1,11 @@
+{
+  "name": "every-skill",
+  "owner": { "name": "HYPERPASTA" },
+  "plugins": [
+    {
+      "name": "every-skill",
+      "source": "./",
+      "description": "One skill that holds over 300 checked expert guides and opens only the one a task needs."
+    }
+  ]
+}
