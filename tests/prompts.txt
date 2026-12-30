@@ -1,0 +1,133 @@
+# prompt | guides that would be right, or - when the check must stay silent
+# These were used while the word list was made. tests/prompts-new.txt was written afterwards.
+i cant decide between two apartments, help me weigh them up | decision-matrix
+what could go wrong with my plan to quit and open a cafe | thinking-pre-mortem, grilling, evaluating-startup-ideas
+roughly how many piano tuners are there in chicago | estimation-fermi
+give me lots of ideas for a birthday party theme | brainstorm-diverge-converge
+look into the best evidence on whether intermittent fasting works and give me a report with sources | deep-research, literature-review
+is this article telling the truth? check the claims | doublecheck
+help me find out who my great grandparents were | family-history-planning
+format my bibliography in APA style | citation-management
+teach me how to play chess step by step | teach-me
+i have a biology exam on friday, help me study | exam-ready
+make flashcards from these notes | create-flashcards
+how does a jet engine work | explain
+this essay sounds like chatgpt wrote it, make it sound human | humanizer
+translate this letter to german | translate
+write an email to my boss asking for a day off | professional-communication, managing-up
+i have to give a speech at my sisters wedding | public-speaking
+fix the grammar in this text | copy-editor
+turn this meeting recording transcript into notes with action items | summarize-meeting
+write a poem about the sea | verse-craft
+help me write a song about my dog | lyric-writer
+continue my fantasy story, chapter 4 | chapter-writing, writers-helper
+the magic system in my novel needs rules | worldbuilding
+write a script for a youtube video about volcanoes | video-script
+i want to publish my book on amazon | publishing
+fill in this pdf form for me | pdf
+make a powerpoint about climate change | pptx
+combine these two excel files into one spreadsheet | xlsx
+edit this word document and keep the formatting | docx
+my downloads folder is a mess, sort it | file-organizer
+convert this docx to markdown | markitdown
+which of my products sold best last year? here is the csv | analyze-data, xlsx
+make a bar chart of these numbers | data-visualization
+is the difference between these two groups significant | statistical-analysis
+write a sql query that finds duplicate customers | sql-queries
+train a model to predict house prices with scikit | scikit-learn
+make this website look nicer | frontend-design, refactoring-ui
+the page jumps around while it loads | fix-layout-shift
+the button animation feels wrong, make it smoother | improve-animations, emil-design-eng
+design a logo and colors for my bakery | brand-designer
+make an infographic about recycling | infographic
+cut the first 10 seconds off this mp4 and add subtitles | ffmpeg-skill
+resize all the photos in this folder to 1080 pixels | image-magick
+draw a flowchart of the signup process | mermaid-diagrams, diagram-design, excalidraw-diagram-generator
+make a thumbnail for my youtube video | youtube-thumbnail
+my app crashes when i click save, find out why | systematic-debugging, diagnosing-bugs
+review my code before i merge it | code-review
+this function is too complicated, clean it up | code-simplification
+write a readme for this repo | crafting-effective-readmes
+i have a merge conflict in git | git-workflow-and-versioning
+this script takes forever, make it faster | performance-optimization
+explain how this codebase is organised, im new here | codebase-onboarding
+write unit tests first for a password checker | test-driven-development
+write a python script that renames files by date | python-pro, modern-python, file-organizer
+build a rest api with fastapi | fastapi-expert, api-and-interface-design
+my react component keeps rerendering | react-best-practices, react-composition
+fix the borrow checker error in my rust program | rust-engineer
+make a chrome extension that hides comments | chrome-extension
+write a batch file that backs up my documents | batch-files
+make an iphone app that shows the weather in swiftui | write-swift
+check if my website works for blind people | accessibility
+my site loads slowly on phones | performance, core-web-vitals
+are there security holes in my code | security-audit, security-and-hardening
+set up docker compose for my app | docker-patterns
+set up my router and a home server for movies | homelab-network-setup
+make github actions run my tests on every push | ci-cd-and-automation
+make a platformer game in godot | godot-gdscript, godot-nodes-scenes, game-concept
+the graphics in my game look flat, make them realistic | make-it-real, lighting-look
+write a roblox script for a coin pickup | roblox-luau
+make a minecraft mod that adds a new sword | minecraft-modding
+the enemies in my game walk into walls | game-ai
+my game stutters every few seconds | frame-perf
+how do i release my game on steam | steam-publish
+design a phone stand i can 3d print | 3d-printing
+make a blender model of a chair | blender-modeling, text-to-blender
+the led on my arduino board doesnt light up, check my circuit | electronics, esp32-development
+turn the lights on at sunset with home assistant | home-assistant-best-practices
+write facebook ads for my gym | ads, ad-creative
+why doesnt my website show up on google | seo-audit, seo
+write an instagram post about our new coffee | social
+how much should i charge for my online course | pricing
+is my startup idea any good | evaluating-startup-ideas
+look over this rental contract for anything bad | contract-review
+write a quote for a painting job for a customer | proposal-builder
+who are our main competitors and how do we compare | competitor-analysis, market-research
+improve my resume for this job | resume-tailor
+i have a job interview tomorrow, practise with me | job-interview-coaching
+they offered me 60k, how do i ask for more | salary-negotiation-prep
+write a cover letter for a warehouse job | cover-letter-generator
+plan a 5 day trip to rome | travel-guide
+what can i cook with chicken, rice and spinach | chef-assistant, meal-plan
+the leaves on my monstera are turning yellow | houseplants
+i got a text that my package is stuck and i must pay 2 dollars, is it real | scam-check
+my laptop got really slow, what can i do | windows-pc-help
+the kitchen tap is dripping | home-repair
+make me a workout plan for home without equipment | workout-plan
+i spend too much money every month, help me save | personal-budget
+which headphones should i buy under 100 dollars | buying-guide
+make a skill that checks my invoices | skill-creator
+write a better prompt for making product photos | prompt-engineering-patterns
+build an mcp server for my calendar | mcp-builder
+organise my obsidian vault with links between notes | obsidian-markdown
+yes | -
+hi | -
+thanks, that looks great | -
+ok do it | -
+continue | -
+what time is it in tokyo | -
+no, the other one | -
+why did you do that | -
+stop | -
+how are you today | -
+that didn't work, try again | -
+what is 12 times 14 | -
+can you explain that again in simple words | -
+go ahead and finish it | -
+who won the world cup in 2018 | -
+undo the last change | -
+make it a bit bigger | -
+tell me a joke | -
+are you sure about that | -
+yes please, and be quick | -
+what did you change | -
+use the second option you gave me | -
+i dont like it | -
+wait, not yet | -
+is it done | -
+where did you save the file | -
+good morning claude | -
+what model are you | -
+never mind | -
+show me | -

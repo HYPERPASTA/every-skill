@@ -10,6 +10,8 @@ One entry, many guides. Only what the task needs is read.
 
 ## Steps
 
+If a quick-check note already named a guide that fits, start at step 3.
+
 1. Pick the category below and read its file `index/<category>.md`. If two fit, read both. If the user named a skill, search `index/` for that name instead.
 2. Choose the **one** guide that fits best, or up to three for different stages of the work (for example plan, build, check). More guides make the result worse.
 3. Read `library/<category>/<name>/GUIDE.md`, then only the extra files it names for this case.

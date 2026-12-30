@@ -1,0 +1,222 @@
+# Everyday words that point to a guide, used by the quick check. guide: words
+grilling: challenge question poke holes critique plan stress-test honest feedback
+interview-me: unsure vague figure requirements
+idea-refine: rough idea concept sharpen
+brainstorm-diverge-converge: ideas brainstorm suggestions names theme options creative
+decision-matrix: decide choose between options compare weigh pros cons decision should whether stay either choice torn
+estimation-fermi: roughly estimate approximately guess
+scout-mindset-bias-check: biased wrong belief objective
+postmortem: failed failure lessons incident disaster flop learn mistakes went
+thinking-pre-mortem: risk risks wrong fail plan
+thinking-steel-manning: argue debate opposing counterargument side
+to-questionnaire: questionnaire survey questions
+deep-research: research report sources evidence investigate look into scientists science summarise findings latest
+doublecheck: true truth fact check claims fake news accurate verify
+market-research: market industry companies trends
+literature-review: papers studies academic journal evidence
+scientific-writing: paper abstract manuscript thesis
+citation-management: citation cite bibliography references apa mla bibtex
+math-olympiad: math proof prove olympiad theorem
+family-history-planning: ancestors grandparents great-grandparents family tree genealogy relatives
+teach-me: teach learn lesson beginner tutor course guitar piano language
+socratic-tutor: homework tutor hint
+exam-ready: exam test study revise quiz school midterm finals
+memory-retrieval-learning: memorise memorize remember vocabulary spaced repetition study
+create-flashcards: flashcards anki cards notes vocabulary
+explain: explain how does work understand
+humanizer: human sounds chatgpt ai-written robotic natural essay
+writing-clearly-and-concisely: rewrite clearer shorter concise wordy paragraph sentence easier readable simpler
+internal-comms: newsletter announcement company update
+technical-article-writer: blog post article tutorial
+press-release-writer: press release news media
+linkedin-ghostwriting: linkedin post
+public-speaking: speech talk toast wedding presentation nervous audience retirement birthday funeral eulogy graduation
+professional-communication: email boss colleague manager message work reply complaint apology invitation
+difficult-workplace-conversations: conflict coworker conversation confront
+feedback-mastery: feedback employee review
+influence-and-negotiation: negotiate persuade convince
+summarize-meeting: meeting transcript minutes notes recording
+translate: translate translation german spanish french latvian russian english language italian portuguese polish chinese japanese korean arabic
+copy-editor: grammar spelling proofread typos punctuation text paragraph sentence essay
+premise-workshop: story idea premise
+plot-structure: plot outline story novel
+character-management: character characters protagonist villain backstory
+worldbuilding: world magic fantasy kingdom novel
+scene-craft: scene
+chapter-writing: chapter story continue novel write
+revision-continuity: plot holes consistency
+verse-craft: poem poems poetry rhyme haiku limerick
+interactive-fiction: choose adventure interactive story
+publishing: publish book amazon kdp kindle
+lyric-writer: song lyrics chorus verse rap
+video-script: script youtube video tiktok shorts voiceover podcast episode
+docx: word docx document letter report template
+pdf: pdf pdfs form merge split sign page pages scanned
+pptx: powerpoint slides presentation deck pptx slideshow slide class
+xlsx: excel spreadsheet xlsx csv sheet workbook formula column columns totals cells
+theme-factory: theme colours fonts
+markdown-to-epub-converter: epub ebook
+markitdown: convert markdown docx
+file-organizer: folder files downloads sort mess messy rename duplicates desktop tidy
+analyze-data: data csv numbers sales which best
+explore-data: dataset data
+statistical-analysis: significant significance statistics p-value groups t-test average
+data-visualization: chart graph plot bar line pie
+build-dashboard: dashboard
+sql-queries: sql query database select join
+data-cleaning: clean missing duplicates rows data
+scikit-learn: predict model train machine learning classifier regression classify clustering forecast
+frontend-design: website page landing nicer beautiful design look homepage portfolio site html css
+refactoring-ui: ugly ui interface nicer look
+fix-layout-shift: jumps shifts layout moves loads
+improve-animations: animation smoother jerky motion
+emil-design-eng: animation button polish
+brand-designer: logo brand branding colors identity
+web-typography: font fonts typography
+ux-heuristics: usability confusing users
+canvas-design: poster flyer art
+gif-creator: gif
+diagram-design: diagram architecture flowchart
+mermaid-diagrams: flowchart diagram sequence
+excalidraw-diagram-generator: sketch diagram whiteboard
+ffmpeg-skill: video mp4 cut trim clip subtitles audio mp3 convert compress captions film movie clips mov shrink
+image-magick: resize photos images pictures jpg png convert crop pixels photo picture image background watermark
+infographic: infographic
+youtube-thumbnail: thumbnail youtube
+brainstorming: feature design app build
+prototype: prototype quick demo
+systematic-debugging: bug error crash crashes broken fails failing exception fix app
+diagnosing-bugs: bug weird intermittent
+test-driven-development: tests test unit first tdd
+code-review: review code pull request merge pr
+receiving-code-review: comments reviewer
+code-simplification: complicated simplify clean refactor function code messy
+codebase-onboarding: codebase repo project understand new organised
+api-and-interface-design: api rest endpoint endpoints
+performance-optimization: slow faster speed optimize script program
+crafting-effective-readmes: readme
+changelog-generator: changelog release notes
+commit-work: commit
+git-workflow-and-versioning: git merge conflict branch rebase
+python-pro: python script py
+python-testing-patterns: pytest
+fastapi-expert: fastapi
+javascript-pro: javascript js node
+typescript-pro: typescript ts
+react-best-practices: react rerender rerendering hooks
+react-composition: react component props
+nextjs-developer: nextjs next.js
+rust-engineer: rust cargo borrow
+golang-pro: golang goroutine
+cpp-pro: c++ cpp
+csharp-developer: c# csharp dotnet
+kotlin-specialist: kotlin android
+write-swift: swift swiftui iphone ios app xcode
+embedded-systems: firmware microcontroller stm32
+bash-defensive-patterns: bash shell
+batch-files: batch bat cmd windows script
+sql-optimization: slow query index
+database-schema-designer: schema tables database
+chrome-extension: chrome extension browser addon firefox
+playwright-cli: browser click
+webapp-testing: playwright test web
+core-web-vitals: slow loading lcp cls speed site
+accessibility: accessible blind screen reader disabled contrast wcag
+seo: google search ranking meta
+performance: website site loads slow slowly load faster loading heavy images
+windows-desktop-e2e: desktop windows automated
+security-audit: security holes vulnerabilities hacked safe code
+security-and-hardening: secure password login
+dependency-auditor: outdated dependencies packages npm
+docker-patterns: docker compose container
+ci-cd-and-automation: github actions ci pipeline deploy push
+homelab-network-setup: router wifi network server nas home vlan
+game-assets: sprites textures models game asset
+game-audio: game sound music effects
+game-netcode: multiplayer online lag game
+game-balance: balance economy difficulty game
+game-concept: game idea design
+game-feel: controls jump responsive game
+game-ui: hud menu game
+level-design: level map game
+frame-perf: fps stutter stutters lag game frame drops
+gpu-api: directx vulkan webgpu d3d12
+lighting-look: lighting shadows dark flat game graphics
+make-it-real: realistic graphics game detailed better flat
+render-debug: glitch artifact flickering texture rendering
+shader-write: shader hlsl glsl
+temporal-upscale: dlss fsr taa upscaling
+game-ai: enemy enemies npc pathfinding game walls
+procedural-gen: procedural random generated terrain
+save-systems: save load game progress
+dialogue-systems: dialogue npc talk
+physics-tuning: physics collision game
+godot-gdscript: godot gdscript platformer
+godot-nodes-scenes: godot scene node
+unity-csharp-scripting: unity
+unreal-blueprints: unreal blueprint
+roblox-luau: roblox luau lua script
+roblox-studio-workflow: roblox studio
+pygame-core: pygame
+steam-publish: steam release game store
+itch-publish: itch itch.io
+threejs-fundamentals: threejs three.js 3d web
+minecraft-modding: minecraft mod fabric forge neoforge sword item block
+minecraft-datapack: minecraft datapack mcfunction
+minecraft-resource-pack: minecraft texture resource pack
+minecraft-server-admin: minecraft server
+3d-printing: 3d print printer printable stl filament slicer stand holder
+cad: cad step parametric part
+blender-modeling: blender model mesh
+text-to-blender: blender scene model
+electronics: circuit led resistor arduino breadboard solder voltage pcb
+esp32-development: esp32 arduino sensor board
+home-assistant-best-practices: home assistant lights automation smart zigbee
+copywriting: landing page copy headline slogan
+social: instagram tiktok twitter facebook post social caption hashtags followers viral
+emails: newsletter email campaign subscribers opens open unsubscribe
+cold-email: outreach cold email prospects
+ads: ads facebook google campaign advertising
+ad-creative: ads ad creative facebook
+seo-audit: google show rank ranking website traffic
+cro: conversion signup visitors sign signups customers convert
+launch: launch product hunt
+pricing: price charge cost pricing much subscription
+app-store-optimization: app store listing
+domain-name-brainstormer: domain name names company business brand called
+evaluating-startup-ideas: startup business idea good
+market-sizing: tam market size
+competitor-analysis: competitors competitor compare rivals
+create-prd: prd requirements
+financial-modeling: forecast revenue model cash
+meetings: agenda meeting
+contract-review: contract lease rental agreement terms sign nda clause fair landlord
+proposal-builder: quote proposal estimate customer job client offer
+fundraising: investors pitch raise funding
+resume-tailor: resume cv job improve
+resume-ats-optimizer: resume cv ats
+cover-letter-generator: cover letter job application apply applying
+job-interview-coaching: interview job practise practice questions hired hiring recruiter
+salary-negotiation-prep: salary offer offered raise pay more negotiate
+offer-comparison-analyzer: offers job compare
+travel-guide: trip travel vacation holiday itinerary flight hotel visit days city abroad weekend airport packing passport
+chef-assistant: cook recipe dinner bake chicken rice oven food soup cake bread pasta steak sauce boil fry egg eggs ingredients
+houseplants: plant plants leaves yellow monstera watering pot basil dying flower flowers grow garden herbs cactus orchid succulent soil
+life-coach: habit goals motivation stuck life motivated lazy procrastinate confidence routine lonely
+deep-work: focus distracted concentrate schedule procrastinating phone distractions productivity
+personal-budget: money budget spend save debt spending month subscriptions bills rent income salary savings loan credit expensive
+meal-plan: meals meal diet week groceries shopping eat lunch breakfast toddler family vegetarian
+workout-plan: workout exercise gym muscle training fitness weight stronger dumbbells abs run running lose cardio stretch squat marathon
+buying-guide: buy which best under dollars gift recommend headphones phone laptop tv worth budget cheap camera bike present
+scam-check: scam fraud phishing fake suspicious text package pay real bank link microsoft call caller caught stranger password gift card crypto lottery won prize
+home-repair: tap leak dripping drain toilet wall repair door paint kitchen broken hole patch furniture lamp socket sink clogged shelf tile fridge washing machine squeaky
+windows-pc-help: laptop pc computer windows slow freeze blue screen wifi printer driver restarts crashes keyboard mouse bluetooth internet update storage disk full
+skill-creator: skill skills
+prompt-engineering-patterns: prompt prompts better
+mcp-builder: mcp server
+claude-md-improver: claude.md
+obsidian-markdown: obsidian vault notes links
+json-canvas: canvas mind map
+thinking-reversibility: regret undo commitment
+thinking-five-whys-plus: root cause keeps happening
+observability-and-instrumentation: logging logs monitoring metrics tracing alerts

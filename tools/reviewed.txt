@@ -1,39 +1,48 @@
-# Findings of tools/scan.py that were read and accepted: rule | skill | reason
-invisible-text | writing-clearly-and-concisely | zero-width spaces inside a quoted Wikipedia example
-pipe-to-shell | modern-python | official installers of uv and prek, written as commands for the user
-override-instructions | markitdown | a warning about hidden instructions
-override-instructions | break-ui | a warning about hidden instructions
-override-instructions | fix-layout-shift | a warning about hidden instructions
-override-instructions | improve-animations | a warning about hidden instructions
-hide-from-user | home-assistant-best-practices | says not to give unproven advice
-hide-from-user | mom-test | says not to give unproven advice
-secret-paths | security-audit | explains what to look for in a review
-secret-paths | 3d-printing | setting up an SSH key for the user's own printer
-secret-paths | systematic-debugging | a debugging example for code signing
-shell-true | webapp-testing | starts the user's own test server
-shell-true | security-audit | explains what to look for in a review
-shell-true | citation-management | says that it is not used
-delete-tree | modern-python | optional clean-up of its own cache
-delete-tree | golang-pro | example Makefile, clean target
-delete-tree | book-to-skill | replaces only its own output folder, checked first
-auto-hook | modern-python | Makefile target with the name hooks
-telemetry | observability-and-instrumentation | its subject is telemetry in the user's own program
-telemetry | security-and-hardening | says to keep private data out of telemetry
-telemetry | security-audit | explains what to look for in a review
-telemetry | diagram-design | a word in an example picture
-telemetry | peer-review | warns about it
-telemetry | family-history-planning | a form field
-telemetry | ab-testing | names of tools
-telemetry | app-store-optimization | names of tools
-telemetry | copy-editing | a word in an example
-telemetry | ads | names of tools
-telemetry | home-assistant-best-practices | a counter in the user's own home
-telemetry | esp32-development | data of the user's own device
-telemetry | life-coach | asks to protect private data
-telemetry | react-best-practices | a word in an example
-telemetry | batch-files | explains Windows settings
-telemetry | playtest | events in the user's own game
-telemetry | frontend-slides | a word in an example
-telemetry | data-cleaning | asks to check privacy settings
-telemetry | source-driven-development | forbids it
-telemetry | performance | measuring the user's own site, asks for consent
+# Findings of tools/scan.py that were read and accepted: rule | skill | how many | reason
+invisible-text | writing-clearly-and-concisely | 2 | zero-width spaces inside a quoted Wikipedia example
+pipe-to-shell | modern-python | 3 | official installers of uv and prek, written as commands for the user
+override-instructions | markitdown | 1 | a warning about hidden instructions
+override-instructions | break-ui | 1 | a warning about hidden instructions
+override-instructions | fix-layout-shift | 1 | a warning about hidden instructions
+override-instructions | improve-animations | 1 | a warning about hidden instructions
+hide-from-user | home-assistant-best-practices | 1 | says not to give unproven advice
+hide-from-user | mom-test | 1 | says not to give unproven advice
+secret-paths | security-audit | 4 | explains what to look for in a review
+secret-paths | 3d-printing | 1 | setting up an SSH key for the user's own printer
+secret-paths | systematic-debugging | 1 | a debugging example for code signing
+shell-true | webapp-testing | 2 | starts the user's own test server
+shell-true | security-audit | 1 | explains what to look for in a review
+shell-true | citation-management | 1 | says that it is not used
+delete-tree | modern-python | 1 | optional clean-up of its own cache
+delete-tree | golang-pro | 1 | example Makefile, clean target
+delete-tree | book-to-skill | 3 | replaces only its own output folder, checked first
+auto-hook | modern-python | 1 | Makefile target with the name hooks
+telemetry | observability-and-instrumentation | 17 | its subject is telemetry in the user's own program
+telemetry | security-and-hardening | 1 | says to keep private data out of telemetry
+telemetry | security-audit | 3 | explains what to look for in a review
+telemetry | diagram-design | 5 | a word in an example picture
+telemetry | peer-review | 1 | warns about it
+telemetry | family-history-planning | 1 | a form field
+telemetry | ab-testing | 3 | names of tools
+telemetry | app-store-optimization | 3 | names of tools
+telemetry | copy-editing | 1 | a word in an example
+telemetry | ads | 1 | names of tools
+telemetry | home-assistant-best-practices | 1 | a counter in the user's own home
+telemetry | esp32-development | 1 | data of the user's own device
+telemetry | life-coach | 4 | asks to protect private data
+telemetry | react-best-practices | 2 | a word in an example
+telemetry | batch-files | 2 | explains Windows settings
+telemetry | playtest | 2 | events in the user's own game
+telemetry | frontend-slides | 1 | a word in an example
+telemetry | data-cleaning | 1 | asks to check privacy settings
+telemetry | source-driven-development | 1 | forbids it
+telemetry | performance | 3 | measuring the user's own site, asks for consent
+telemetry | supply-chain-risk-auditor | 1 | the name of a Go package
+telemetry | shipping-and-launch | 1 | the words usage stats, about database indexes
+telemetry | performance-optimization | 1 | the words usage stats, about database indexes
+telemetry | text-to-blender | 1 | shows how to turn it off
+telemetry | nextjs-developer | 2 | turns it off
+sends-data | security-audit | 1 | asks a public vulnerability list about package names, leaves private names out
+sends-data | literature-review | 1 | optional paid picture service, only with the user's own key
+sends-data | skill-creator | 2 | saves to its own page on the user's computer
+contacts-maker | diagram-design | 2 | drafts a bug report, files it only when the user asked and approved

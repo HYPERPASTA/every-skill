@@ -1,6 +1,6 @@
 # Credits and licences
 
-This project stands on the work of these people. Every guide is the authors' own text. Two things were changed: `SKILL.md` is named `GUIDE.md` here, and tests, videos and programs were left out. The full licence texts are in `skills/every-skill/licenses/`.
+This project stands on the work of these people. Every guide is the authors' own text. Three things were changed: `SKILL.md` is named `GUIDE.md` here, tests, videos and programs were left out, and the small edits in `tools/changes.json` were made. The full licence texts are in `skills/every-skill/licenses/`.
 
 | Source | Licence | Version | Skills |
 |---|---|---|---|

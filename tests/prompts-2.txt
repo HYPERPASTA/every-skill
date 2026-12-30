@@ -1,0 +1,85 @@
+# A second set. The word list was improved after it, so it is no longer a fair test.
+should i move abroad or stay where i am | decision-matrix, thinking-reversibility
+pretend you disagree with me and argue against school uniforms | thinking-steel-manning
+our bake sale was a disaster, what can we learn from it | postmortem
+summarise what scientists know about sleep and memory | deep-research, literature-review
+how do i set up a fair experiment with two kinds of fertilizer | experimental-design
+i want to learn italian vocabulary and not forget it | memory-retrieval-learning, create-flashcards, teach-me
+quiz me on the french revolution | exam-ready, socratic-tutor, teach-me
+make this paragraph shorter and easier to read | writing-clearly-and-concisely, copy-editor
+i need to tell my coworker he is always late without a fight | difficult-workplace-conversations, feedback-mastery
+write a toast for my best friends retirement party | public-speaking
+what does this say in english: guten morgen | translate
+my story is boring in the middle, how do i fix the plot | plot-structure
+give my villain a believable backstory | character-management
+write a haiku about winter | verse-craft
+merge these three pdfs | pdf
+i need slides for my history class | pptx
+add a column with totals to my budget spreadsheet | xlsx
+remove the duplicate rows and fix the dates in this csv | data-cleaning, xlsx
+plot temperature over time from this data | data-visualization, matplotlib
+make a dashboard for our support tickets | build-dashboard
+the text on my site is hard to read, pick better fonts | web-typography
+design a poster for the school play | canvas-design
+turn this video into a gif | gif-creator, ffmpeg-skill
+convert all my png files to jpg | image-magick
+the login page throws error 500 since yesterday | systematic-debugging
+write tests for this module with pytest | python-testing-patterns
+make a good commit message for these changes | commit-work
+write a changelog for version 2 | changelog-generator
+add dark mode to my vue app | vue-expert, frontend-design
+my flutter list view is laggy | flutter-expert
+write a c# class that reads a config file | csharp-developer
+this postgres query takes 30 seconds | postgres-best-practices, sql-optimization, performance-optimization
+click through my web app and check that signup works | webapp-testing, playwright-cli
+are any of my npm packages out of date or dangerous | dependency-auditor, supply-chain-risk-auditor
+add logging so i can see what my server is doing | observability-and-instrumentation
+make jumping feel better in my platformer | game-feel
+add multiplayer to my unity game | game-netcode, unity-csharp-scripting
+there are black flickering triangles on the screen in my renderer | render-debug
+generate a random dungeon | procedural-gen
+create a minecraft texture pack with darker stone | minecraft-resource-pack
+start a minecraft server for me and my friends | minecraft-server-admin
+write a shader for ocean waves | shader-write, threejs-shaders
+make a box with a lid for my 3d printer | 3d-printing
+write an openscad model of a gear | openscad
+connect a temperature sensor to an esp32 | esp32-development
+render my blender scene faster | blender-rendering
+write a headline for my landing page | copywriting
+nobody opens my newsletter emails | emails
+get more people to sign up on my site | cro
+i need a name for my cleaning company | domain-name-brainstormer, brainstorm-diverge-converge
+investors want to see our numbers for the next three years | financial-modeling, fundraising
+is this apartment lease fair | contract-review
+make an agenda for mondays team meeting | meetings
+my cv gets rejected by the online system every time | resume-ats-optimizer
+i have two job offers, which should i take | offer-comparison-analyzer
+what should we eat this week, two adults and a toddler | meal-plan
+someone says they are from microsoft and wants to get on my computer | scam-check
+my pc shows a blue screen and restarts | windows-pc-help
+there is a hole in the wall, how do i patch it | home-repair
+i want to get stronger, three days a week with dumbbells | workout-plan
+i cant focus when i work from home | deep-work
+gift for a 10 year old who loves space | buying-guide
+my basil keeps dying | houseplants
+write instructions for my ai agent | writing-for-agents
+great, now do the same for the others | -
+what do you think | -
+how long will that take | -
+can you check it once more | -
+i already told you that | -
+open it | -
+which one is better | -
+how old is the eiffel tower | -
+that looks wrong | -
+put it back how it was | -
+how do you spell necessary | -
+sounds good, start with the first one | -
+what is the capital of peru | -
+wait what | -
+you forgot something | -
+whats the weather today | -
+lets talk about something else | -
+is it safe to close the window now | -
+turn it off | -
+im back | -

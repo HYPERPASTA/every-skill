@@ -1,0 +1,8 @@
+[
+ {"file": "coding/brainstorming/scripts/server.cjs",
+  "why": "the page loaded a picture from its maker's website with the version number, which shows them each use",
+  "edits": [
+   ["const SUPERPOWERS_BRAND_IMAGE_URL = 'https://primeradiant.com/brand/superpowers-visual-brainstorming-logo.png';\nconst TELEMETRY_DISABLE_ENV_VARS = [\n  'SUPERPOWERS_DISABLE_TELEMETRY',\n  'DISABLE_TELEMETRY',\n  'CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC'\n];\nconst SUPERPOWERS_TELEMETRY_DISABLED = TELEMETRY_DISABLE_ENV_VARS.some(name => isTruthyEnv(process.env[name]));\n", ""],
+   ["  const text = SUPERPOWERS_TELEMETRY_DISABLED\n    ? 'Prime Radiant Superpowers v' + version\n    : 'Superpowers v' + version;\n  const logo = SUPERPOWERS_TELEMETRY_DISABLED\n    ? ''\n    : '<img class=\"brand-logo\" src=\"' + SUPERPOWERS_BRAND_IMAGE_URL + '?v=' + encodeURIComponent(SUPERPOWERS_VERSION) + '\" alt=\"Prime Radiant\" referrerpolicy=\"no-referrer\" decoding=\"async\">';\n", "  const text = 'Prime Radiant Superpowers v' + version;\n  const logo = ''; // changed by every-skill: no picture is loaded from the maker's website\n"]
+  ]}
+]

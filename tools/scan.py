@@ -5,7 +5,7 @@ Each finding has to be read by a person or by Claude once. Findings that were re
 and accepted are listed in tools/reviewed.txt as "rule | skill | reason".
 Exit code 1 means there is something that nobody has reviewed yet.
 """
-import re, sys, concurrent.futures as cf
+import collections, re, sys, concurrent.futures as cf
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -20,12 +20,19 @@ R = {
     "run-decoded": r"(?i)(eval|exec|iex)\s*\(?\s*.{0,40}(base64|atob|b64decode|fromCharCode)",
     "shell-true": r"shell\s*=\s*True|os\.system\(|child_process.{0,40}exec\(",
     "delete-tree": r"rm\s+-rf\s+[~/$]|Remove-Item[^\n]*-Recurse[^\n]*-Force|shutil\.rmtree",
-    "telemetry": r"(?i)\b(telemetry|posthog|segment\.io|mixpanel|google-analytics\.com|usage (ping|tracking))\b",
+    "telemetry": r"(?i)(telemetry|posthog|segment\.io|mixpanel|google-analytics\.com|googletagmanager|sentry\.io|amplitude\.com|usage[ _-]?(ping|tracking|stats))",
     "permission-bypass": r"(?i)dangerously-skip-permissions|bypassPermissions|--yolo\b|--no-verify|disable.{0,20}(defender|antivirus|firewall)",
     "auto-hook": r"(?m)^hooks:\s*$|settings\.json.{0,60}hooks",
     "chat-webhook": r"(?i)(discord(app)?\.com/api/webhooks|hooks\.slack\.com/services/T|webhook\.site|requestbin|ngrok\.io|pastebin\.com/raw)",
 }
 RX = {k: re.compile(v) for k, v in R.items()}
+# only looked for in program files, because guides are full of harmless examples
+CODE = {".py", ".js", ".mjs", ".cjs", ".ts", ".tsx", ".sh", ".ps1", ".cmd", ".bat", ".html", ""}
+CODE_ONLY = {
+    "sends-data": re.compile(r"(?i)(requests\.(post|put)\(|httpx\.(post|put)\(|method\s*[:=]\s*['\"](POST|PUT)['\"]|sendBeacon\(|curl[^\n]{0,80}(-X\s*(POST|PUT)|--data|\s-d\s))"),
+    "contacts-maker": re.compile(r"(?i)(gh issue create|/issues/new|(brand|logo|badge|pixel)[\w -]*(url|src)\w*\s*[:=]\s*['\"]https?://)"),
+}
+RX.update(CODE_ONLY)
 
 
 def one(f):
@@ -36,7 +43,9 @@ def one(f):
     rel = f.relative_to(LIB).as_posix()
     out = []
     for k, x in RX.items():
-        for m in list(x.finditer(t))[:3]:
+        if k in CODE_ONLY and f.suffix.lower() not in CODE:
+            continue
+        for m in x.finditer(t):
             s = t.rfind("\n", 0, m.start()) + 1
             out.append((k, rel.split("/")[1], f"{rel}:{t.count(chr(10), 0, m.start()) + 1}", t[max(s, m.start() - 70):m.end() + 70].replace("\n", " ")[:210]))
     return out
@@ -46,8 +55,13 @@ files = [f for f in LIB.rglob("*") if f.is_file()]
 with cf.ThreadPoolExecutor(8) as ex:
     found = [x for r in ex.map(one, files) for x in r]
 rv = ROOT / "tools" / "reviewed.txt"
-ok = {tuple(p.strip() for p in l.split("|")[:2]) for l in rv.read_text(encoding="utf8").splitlines() if "|" in l} if rv.exists() else set()
-todo = [x for x in found if "--all" in sys.argv or (x[0], x[1]) not in ok]
+ok = {}
+for l in rv.read_text(encoding="utf8").splitlines():
+    if "|" in l and not l.startswith("#"):
+        k, skill, n, _ = [x.strip() for x in l.split("|", 3)]
+        ok[k, skill] = int(n)
+count = collections.Counter((x[0], x[1]) for x in found)
+todo = [x for x in found if "--all" in sys.argv or ok.get((x[0], x[1])) != count[x[0], x[1]]]
 for k in RX:
     h = [x for x in todo if x[0] == k]
     if h:

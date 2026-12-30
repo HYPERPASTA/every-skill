@@ -1,0 +1,69 @@
+# The fair test: written after the word list was final, and nothing was changed because of it.
+help me choose between learning french and learning guitar | decision-matrix
+my sister and i keep having the same argument, whats really behind it | thinking-five-whys-plus, thinking-systems
+how many litres of paint does a whole school need, just a rough guess | estimation-fermi
+find studies about screen time and childrens eyesight | literature-review, deep-research
+check if these quotes from einstein are real | doublecheck
+explain how bitcoin mining works | explain
+prepare me for my driving theory test | exam-ready
+reply politely to this angry customer email | professional-communication
+write a eulogy for my grandfather | public-speaking
+proofread my application essay | copy-editor
+turn my blog draft into a linkedin post | linkedin-ghostwriting
+invent a religion for my fantasy kingdom | worldbuilding
+write a breakup song in the style of country music | lyric-writer
+split this pdf into single pages | pdf
+sort my photos into folders by year | file-organizer
+calculate the average and the spread of these test scores | statistical-analysis, analyze-data, xlsx
+make a pie chart of my expenses | data-visualization, xlsx
+create a landing page for my dog walking business | frontend-design, copywriting
+make the menu slide in smoothly | improve-animations, emil-design-eng
+remove the background from this picture | image-magick
+compress this video so i can send it by mail | ffmpeg-skill
+the program gives a null pointer exception | systematic-debugging, diagnosing-bugs
+refactor this messy class | code-simplification
+write a dockerfile for this node project | docker-patterns
+create an android app in kotlin with a login screen | kotlin-specialist
+write a powershell or bash script that deletes old logs | bash-defensive-patterns, batch-files
+design the database tables for a library | database-schema-designer
+is it safe to store passwords like this in my code | security-and-hardening, security-audit
+my unity character falls through the floor | unity-physics, physics-tuning
+write a boss fight with three phases for my game | game-ai, game-balance, level-design
+add shadows to my three.js scene | threejs-lighting
+make a minecraft datapack that gives players a kit | minecraft-datapack
+design a wall hook i can print | 3d-printing
+animate a bouncing ball in blender | blender-animation
+write product descriptions for my online shop | copywriting, product-marketing
+plan my posts for tiktok next month | social, content-strategy
+write a business plan for a food truck | lean-canvas, financial-modeling, evaluating-startup-ideas
+my landlord sent a new lease, what should i watch out for | contract-review
+rewrite my cv for a nurse job | resume-tailor
+a week in japan with two kids, what should we do | travel-guide
+how do i cook a steak without burning it | chef-assistant
+i won a lottery i never entered, they want my bank details | scam-check
+the wifi on my laptop keeps dropping | windows-pc-help, homelab-network-setup
+my washing machine is leaking | home-repair
+help me run my first 5k | workout-plan
+i want to stop scrolling on my phone and get work done | deep-work, life-coach
+is this vacuum worth 300 dollars | buying-guide
+turn this textbook into a skill | book-to-skill
+that is exactly what i wanted | -
+no stop, you misunderstood me | -
+can you shorten your last answer | -
+who are you | -
+did it work | -
+how many legs does a spider have | -
+ok next | -
+leave it like this | -
+why is it taking so long | -
+i changed my mind | -
+say that again | -
+how tall is mount everest | -
+yes, both of them | -
+i will do it myself later | -
+it still doesnt work | -
+perfect, publish it | -
+what does this button do | -
+you can delete that one | -
+give me a second | -
+how far is the moon | -

@@ -203,19 +203,41 @@ def main():
         (SKILL / "index" / f"{c['id']}.md").write_text(
             f"# {c['title']}\n\nRead `library/{c['id']}/<name>/GUIDE.md` for the one or two that fit.\n\n" +
             "".join(f"- **{n}**: {w}\n" for _, n, w, _ in rows), encoding="utf8", newline="\n")
+    extra = dict(l.split(": ", 1) for l in (ROOT / "tools" / "words.txt").read_text(encoding="utf8").splitlines()
+                 if l and not l.startswith("#"))
+    if set(extra) - set(seen):
+        sys.exit("tools/words.txt names guides that do not exist: " + ", ".join(sorted(set(extra) - set(seen))))
+    pool.shutdown()
+    for ch in json.loads((ROOT / "tools" / "changes.json").read_text(encoding="utf8")):
+        f = SKILL / "library" / ch["file"]
+        text = f.read_text(encoding="utf8")
+        for old, new in ch["edits"]:
+            if text.count(old) != 1:
+                sys.exit(f"tools/changes.json: {ch['file']} is different now, look at it again")
+            text = text.replace(old, new)
+        f.write_text(text, encoding="utf8", newline="\n")
+    rows = []
+    for c in cats:
+        order = {id(p): i for i, p in enumerate(c["picks"])}
+        for _, n, w, _ in sorted(entries[c["id"]], key=lambda e: order[id(e[0])]):
+            d = fm_field((SKILL / "library" / c["id"] / n / "GUIDE.md").read_text(encoding="utf8", errors="replace"), "description")
+            d = " ".join(sorted(set(re.findall(r"[a-z0-9][a-z0-9+#]+", d.lower().replace("'", "")))))
+            rows.append(json.dumps([c["id"], n, w, extra.get(n, ""), d], ensure_ascii=False))
+    (SKILL / "hooks" / "guides.js").write_text("// Made by tools/build.py: topic, guide, purpose, everyday words, words from its description\n"
+        "export const GUIDES = [\n" + ",\n".join(rows) + "\n]\n", encoding="utf8", newline="\n")
     main_md = SKILL / "SKILL.md"
     s = main_md.read_text(encoding="utf8")
     table = "".join(f"| `{c['id']}` | {c['when']} |\n" for c in cats)
     s = re.sub(r"(\|---\|---\|\n)(<!-- categories -->\n|(?:\| `.*\n)+)", lambda m: m[1] + table, s, count=1)
     main_md.write_text(s, encoding="utf8", newline="\n")
-    pool.shutdown()
     for r in repos.values():
         for s in r["skills"]:
             s["files"] = s["files"].result()
     LOCK.write_text(json.dumps(dict(repos=dict(sorted(repos.items(), key=lambda x: x[0].lower()))), indent=1) + "\n",
                     encoding="utf8", newline="\n")
-    rows = ["# Credits and licences\n\nThis project stands on the work of these people. Every guide is the authors' own text. Two things "
-            "were changed: `SKILL.md` is named `GUIDE.md` here, and tests, videos and programs were left out. "
+    rows = ["# Credits and licences\n\nThis project stands on the work of these people. Every guide is the authors' own text. Three things "
+            "were changed: `SKILL.md` is named `GUIDE.md` here, tests, videos and programs were left out, and the small "
+            "edits in `tools/changes.json` were made. "
             "The full licence texts are in `skills/every-skill/licenses/`.\n\n| Source | Licence | Version | Skills |\n|---|---|---|---|\n"]
     for r, v in sorted(repos.items(), key=lambda x: (x[0] == "own", x[0].lower())):
         n = ", ".join(s["name"] for s in v["skills"])
