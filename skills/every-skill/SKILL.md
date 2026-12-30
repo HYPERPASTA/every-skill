@@ -55,7 +55,7 @@ If nothing fits, work without a guide. Do not force one.
 
 ## How to read the guides
 
-- Paths in a guide start from that guide's own folder. `${CLAUDE_SKILL_DIR}`, `{baseDir}` and `<skill>` mean that folder; run scripts by their full path, from the user's project.
+- Paths in a guide start from that guide's own folder. `CLAUDE_SKILL_DIR`, `{baseDir}` and `<skill>` mean that folder; run scripts by their full path, from the user's project.
 - `SKILL.md` in a guide means its `GUIDE.md`.
 - Another skill named in a guide (`/name`, `superpowers:name`) may be here too: search `index/` for it. If it or a linked file is not here, go on without it.
 - Tool names from other apps mean the closest tool you have.
